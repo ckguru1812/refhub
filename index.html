@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -8,6 +7,7 @@
   <meta name="description" content="Find community-verified referral codes, working invite links, and step-by-step signup bonus guides for top UPI, fintech, investing, AI, shopping, and delivery apps on MyReferralCode." />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://myreferralcode.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="website" />
@@ -172,11 +172,6 @@
 
       <!-- Action Buttons -->
       <div class="flex items-center gap-2 shrink-0">
-        <button id="btn-seo-toolkit" type="button" class="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200/80 transition" title="Inspect SEO Schema &amp; AI Overview Toolkit">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-          <span>SEO &amp; AI Hub</span>
-        </button>
-
         <button id="btn-saved-drawer" type="button" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition" aria-label="Open saved codes">
           <i data-lucide="bookmark" class="w-4 h-4 text-emerald-600"></i>
           <span class="hidden sm:inline">Saved</span>
@@ -200,11 +195,7 @@
       <a href="#calculator" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">Savings Calculator</a>
       <a href="#comparison" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">Top Bonuses Table</a>
       <a href="#faq" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">FAQ &amp; Guides</a>
-      <button id="btn-seo-toolkit-mobile" type="button" class="w-full mt-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200">
-        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-        <span>Open SEO &amp; AI Overview Toolkit</span>
-      </button>
-    </div>
+      </div>
   </header>
 
   <main id="top">
@@ -243,15 +234,15 @@
         <!-- Dynamic Trust Metrics -->
         <div class="mt-10 grid grid-cols-3 gap-3 sm:gap-6 max-w-xl mx-auto pt-6 border-t border-white/10">
           <div>
-            <div id="stat-total-offers" class="text-xl sm:text-2xl font-extrabold text-white">0</div>
+            <div id="stat-total-offers" class="text-xl sm:text-2xl font-extrabold text-white">9</div>
             <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Active Offers</div>
           </div>
           <div>
-            <div id="stat-avg-rate" class="text-xl sm:text-2xl font-extrabold text-emerald-400">0%</div>
+            <div id="stat-avg-rate" class="text-xl sm:text-2xl font-extrabold text-emerald-400">93%</div>
             <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Avg. Success Rate</div>
           </div>
           <div>
-            <div id="stat-total-votes" class="text-xl sm:text-2xl font-extrabold text-indigo-300">0</div>
+            <div id="stat-total-votes" class="text-xl sm:text-2xl font-extrabold text-indigo-300">912</div>
             <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Community Checks</div>
           </div>
         </div>
@@ -266,7 +257,7 @@
 
         <div class="flex flex-wrap items-center justify-between gap-3 bg-white p-3.5 rounded-2xl border border-slate-200/80 shadow-sm">
           <div class="flex flex-wrap items-center gap-3">
-            <span id="results-count" class="text-sm font-semibold text-slate-700">Showing 0 offers</span>
+            <span id="results-count" class="text-sm font-semibold text-slate-700">Showing 9 offers</span>
             <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-700 cursor-pointer select-none pl-3 border-l border-slate-200">
               <input id="toggle-verified-only" type="checkbox" class="w-4 h-4 rounded text-emerald-600 focus:ring-emerald-500 border-slate-300" />
               <span>90%+ Verified Only</span>
@@ -284,8 +275,6 @@
           </div>
         </div>
       </div>
-
-      
 
       <!-- Offer Cards Grid -->
       <div id="offers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
@@ -400,7 +389,9 @@
               <th class="py-3.5 px-4 text-right">Code</th>
             </tr>
           </thead>
-          <tbody id="summary-table-body" class="divide-y divide-slate-100 text-sm"></tbody>
+          <tbody id="summary-table-body" class="divide-y divide-slate-100 text-sm">
+            <tr><td class="py-3 px-4 font-bold text-slate-900"><a href="/groww-referral-code.html" class="hover:text-emerald-700 underline">Groww</a></td><td class="py-3 px-4 text-slate-600">Investing</td><td class="py-3 px-4 font-medium text-emerald-700">Welcome reward + ₹0 Demat opening fee</td><td class="py-3 px-4 text-slate-600 text-xs">Complete Aadhaar e-KYC as new user</td><td class="py-3 px-4"><span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700">96%</span></td><td class="py-3 px-4 text-right font-mono text-xs font-bold">YOUR-CODE-HERE</td></tr>
+          </tbody>
         </table>
       </div>
     </section>
@@ -436,7 +427,24 @@
         <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Frequently Asked Questions</h2>
         <p class="text-sm text-slate-600 mt-1">Direct answers about using, verifying, and submitting referral codes on MyReferralCode.</p>
       </div>
-      <div id="faq-list" class="space-y-3"></div>
+      <div id="faq-list" class="space-y-3">
+        <details open class="group bg-white rounded-2xl border border-slate-200 px-5 py-4">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-slate-900 text-sm sm:text-base"><span>How does MyReferralCode verify working referral codes?</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Every listing tracks real-time community Worked and Expired votes to compute a live Success Rate percentage alongside a last-verified timestamp, keeping active codes at the top.</p>
+        </details>
+        <details class="group bg-white rounded-2xl border border-slate-200 px-5 py-4">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-slate-900 text-sm sm:text-base"><span>Why did a referral code not apply to my account?</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Most apps restrict referral codes to brand-new users registering with a new phone number or email, and require entering the code before completing signup or before your first qualifying order.</p>
+        </details>
+        <details class="group bg-white rounded-2xl border border-slate-200 px-5 py-4">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-slate-900 text-sm sm:text-base"><span>Can I submit my own referral code on MyReferralCode?</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. Click Post a Code, enter your app name, category, referral code, invite link, and bonus terms to publish your offer to the directory.</p>
+        </details>
+        <details class="group bg-white rounded-2xl border border-slate-200 px-5 py-4">
+          <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-slate-900 text-sm sm:text-base"><span>Are referral bonuses guaranteed to stay the same?</span></summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">No. App publishers can update cashback amounts, minimum spend thresholds, or expiration rules at any time, so always confirm the active offer inside the app before paying.</p>
+        </details>
+      </div>
     </section>
   </main>
 
@@ -459,10 +467,11 @@
         <strong class="text-slate-800">MyReferralCode</strong> &copy; 2026 &mdash; All rights reserved.
         <p class="text-xs text-slate-400 mt-1">Offers are user-submitted and may contain referral links. Always verify active terms inside the official app.</p>
       </div>
-      <div class="flex items-center gap-4">
-        <button id="btn-footer-seo" type="button" class="font-semibold text-indigo-600 hover:underline">SEO &amp; AI Overview Hub</button>
+      <div class="flex flex-wrap items-center gap-4">
         <a href="#directory" class="hover:text-slate-800">Directory</a>
-        <a href="#faq" class="hover:text-slate-800">FAQ</a>
+        <a href="/about.html" class="hover:text-slate-800">About</a>
+        <a href="/contact.html" class="hover:text-slate-800">Contact</a>
+        <a href="/privacy-policy.html" class="hover:text-slate-800">Privacy &amp; Disclosure</a>
       </div>
     </div>
   </footer>
@@ -585,18 +594,6 @@
     </div>
   </div>
 
-  
-      <div class="px-6 pt-4 border-b border-slate-200 flex gap-2 overflow-x-auto no-scrollbar">
-        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-indigo-600 text-indigo-700 whitespace-nowrap" data-tab="playbook">Page 1 &amp; AI Overview Checklist</button>
-        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap" data-tab="schema">Live JSON-LD Schema</button>
-        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap" data-tab="crawl">robots.txt &amp; sitemap.xml</button>
-        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap" data-tab="data">Export / Import JSON</button>
-      </div>
-
-      <div id="seo-tab-content" class="p-6 text-sm space-y-4"></div>
-    </div>
-  </div>
-
   <!-- DRAWER: Saved Codes Vault -->
   <div id="drawer-saved" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex justify-end" role="dialog" aria-modal="true" aria-labelledby="saved-drawer-title">
     <div class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col">
@@ -625,8 +622,8 @@
     // Leave empty to run with built-in starter catalog + browser persistence.
     // =========================================================================
     const SUPABASE_CONFIG = {
-      url: 'https://jefqeklnrbyrkikfjuud.supabase.co',
-      anonKey: 'sb_publishable_H3m4TX6seo3AfiKF7txnkw_iGG1XrMv'
+      url: '',
+      anonKey: ''
     };
 
     const STORAGE_KEY = 'mrc_state_v2';
@@ -1368,133 +1365,6 @@
       lucide.createIcons();
     }
 
-    function renderSeoTab() {
-      const container = document.getElementById('seo-tab-content');
-      document.querySelectorAll('.seo-tab').forEach(btn => {
-        const active = btn.dataset.tab === state.seoTab;
-        btn.className = `seo-tab px-3.5 py-2 text-xs font-bold border-b-2 whitespace-nowrap ${
-          active ? 'border-indigo-600 text-indigo-700' : 'border-transparent text-slate-500 hover:text-slate-800'
-        }`;
-      });
-
-      if (state.seoTab === 'playbook') {
-        container.innerHTML = `
-          <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-indigo-950 text-xs sm:text-sm leading-relaxed">
-            <strong>Important SEO Reality:</strong> No HTML template alone can guarantee #1 Google rankings or AI Overview placement. This page already includes semantic HTML5, FAQPage/HowTo/WebSite JSON-LD, and comparison tables—pair it with the 5 high-impact steps below when deploying to <strong>myreferralcode.com</strong>.
-          </div>
-          <ol class="space-y-3 text-slate-700 text-xs sm:text-sm">
-            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-              <strong class="text-slate-900">1. Create Dedicated Static / SSR App Pages (Critical):</strong> Google rarely ranks a single client-side page for hundreds of app names. Generate individual URLs like <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">/akshayakalpa-referral-code</code> or <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">/groww-referral-code</code> using Next.js, Astro, or static HTML generation so Googlebot sees full HTML immediately without waiting for Supabase JS.
-            </li>
-            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-              <strong class="text-slate-900">2. Answer-First Blocks for Google AI Overviews (GEO/AEO):</strong> Place a crisp 40–60 word direct answer at the top of each app page stating the exact code, bonus amount, minimum spend, and last-verified date, followed by a comparison table and numbered steps.
-            </li>
-            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-              <strong class="text-slate-900">3. Freshness &amp; Original Proof (E-E-A-T):</strong> Show real "Last Tested" dates, screenshots of the bonus applied, and transparent terms (e.g., wallet credit vs. bank cashback). AI Overviews strongly prefer pages with verified, non-spammy details.
-            </li>
-            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-              <strong class="text-slate-900">4. Google Search Console &amp; Indexing:</strong> Verify <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">myreferralcode.com</code> in Google Search Console, submit <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">sitemap.xml</code>, and validate structured data with Google's Rich Results Test.
-            </li>
-            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-              <strong class="text-slate-900">5. Connect Live Supabase Backend:</strong> Open this HTML file, paste your <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">SUPABASE_CONFIG.url</code> and <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">anonKey</code>, or use the Export/Import JSON tab to manage your catalog statically for ultra-fast Core Web Vitals.
-            </li>
-          </ol>
-        `;
-      } else if (state.seoTab === 'schema') {
-        const schemaText = document.getElementById('seo-jsonld').textContent.trim();
-        container.innerHTML = `
-          <div class="flex items-center justify-between">
-            <p class="text-xs text-slate-600">Embedded JSON-LD (WebSite, Organization, HowTo, FAQPage) active on this page:</p>
-            <button id="btn-copy-schema" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white">Copy JSON-LD</button>
-          </div>
-          <pre class="code-font text-xs bg-slate-900 text-emerald-300 p-4 rounded-2xl overflow-x-auto max-h-80">${escapeHtml(schemaText)}</pre>
-        `;
-        document.getElementById('btn-copy-schema').addEventListener('click', () => copyText(schemaText, 'JSON-LD schema copied!'));
-      } else if (state.seoTab === 'crawl') {
-        const robots = `User-agent: *\nAllow: /\n\nSitemap: https://myreferralcode.com/sitemap.xml`;
-        const today = '2026-12-16';
-        const urls = state.offers.map(o => {
-          const slug = o.app.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
-          return `  <url>\n    <loc>https://myreferralcode.com/${slug}-referral-code</loc>\n    <lastmod>${o.lastVerified || today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`;
-        }).join('\n');
-        const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>https://myreferralcode.com/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n${urls}\n</urlset>`;
-
-        container.innerHTML = `
-          <div class="space-y-4">
-            <div>
-              <div class="flex items-center justify-between mb-1.5">
-                <span class="text-xs font-bold text-slate-800">robots.txt</span>
-                <button id="btn-copy-robots" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800">Copy robots.txt</button>
-              </div>
-              <pre class="code-font text-xs bg-slate-900 text-slate-200 p-3.5 rounded-xl overflow-x-auto">${escapeHtml(robots)}</pre>
-            </div>
-            <div>
-              <div class="flex items-center justify-between mb-1.5">
-                <span class="text-xs font-bold text-slate-800">sitemap.xml (Auto-generated from your current offers)</span>
-                <button id="btn-copy-sitemap" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white">Copy sitemap.xml</button>
-              </div>
-              <pre class="code-font text-xs bg-slate-900 text-emerald-300 p-3.5 rounded-xl overflow-x-auto max-h-60">${escapeHtml(sitemap)}</pre>
-            </div>
-          </div>
-        `;
-        document.getElementById('btn-copy-robots').addEventListener('click', () => copyText(robots, 'robots.txt copied!'));
-        document.getElementById('btn-copy-sitemap').addEventListener('click', () => copyText(sitemap, 'sitemap.xml copied!'));
-      } else {
-        const jsonExport = JSON.stringify(state.offers, null, 2);
-        container.innerHTML = `
-          <p class="text-xs text-slate-600">Export your current directory catalog as JSON or paste a JSON array of offers to bulk-import.</p>
-          <div class="flex gap-2">
-            <button id="btn-copy-json" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white">Copy Catalog JSON</button>
-            <button id="btn-reset-demo" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700">Reset to Starter Catalog</button>
-          </div>
-          <div>
-            <label for="json-import-box" class="block text-xs font-bold text-slate-700 mb-1">Import JSON Array</label>
-            <textarea id="json-import-box" rows="6" class="w-full code-font text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder='[{"id":"custom-1","app":"MyApp","category":"Fintech & UPI","code":"MYCODE","benefit":"₹100 bonus","valueInr":100}]'></textarea>
-            <button id="btn-import-json" type="button" class="mt-2 px-4 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white">Import &amp; Replace Catalog</button>
-          </div>
-        `;
-        document.getElementById('btn-copy-json').addEventListener('click', () => copyText(jsonExport, 'Catalog JSON copied!'));
-        document.getElementById('btn-reset-demo').addEventListener('click', () => {
-          state.offers = [...STARTER_OFFERS];
-          state.votes = {};
-          persistState();
-          renderAll();
-          showToast('Starter catalog restored!');
-        });
-        document.getElementById('btn-import-json').addEventListener('click', () => {
-          const val = document.getElementById('json-import-box').value.trim();
-          try {
-            const arr = JSON.parse(val);
-            if (!Array.isArray(arr) || arr.length === 0) throw new Error('Empty');
-            state.offers = arr.map((item, i) => ({
-              id: item.id || 'imp-' + Date.now() + '-' + i,
-              app: item.app || 'Untitled App',
-              category: CATEGORIES.includes(item.category) ? item.category : 'Fintech & UPI',
-              code: item.code || 'CODE',
-              benefit: item.benefit || 'Welcome signup bonus',
-              valueInr: Number(item.valueInr) || 100,
-              referrerBonus: item.referrerBonus || 'Referral reward',
-              referrerValueInr: Number(item.referrerValueInr) || 100,
-              minReq: item.minReq || 'New users only',
-              link: item.link || '',
-              author: item.author || 'Admin',
-              verifiedYes: Number(item.verifiedYes) || 1,
-              verifiedNo: Number(item.verifiedNo) || 0,
-              copies: Number(item.copies) || 0,
-              lastVerified: item.lastVerified || '2026-12-16',
-              color: item.color || 'from-emerald-500 to-teal-600',
-              steps: Array.isArray(item.steps) ? item.steps : []
-            }));
-            persistState();
-            renderAll();
-            showToast(`Imported ${state.offers.length} referral offers!`);
-          } catch (e) {
-            showToast('Invalid JSON format. Provide a valid array of offers.');
-          }
-        });
-      }
-    }
-
     function renderAll() {
       renderStats();
       renderCategories();
@@ -1625,14 +1495,7 @@
           return;
         }
 
-        const seoTab = e.target.closest('.seo-tab');
-        if (seoTab) {
-          state.seoTab = seoTab.dataset.tab;
-          renderSeoTab();
-          return;
-        }
-
-        if (e.target.closest('.mobile-nav-link')) {
+if (e.target.closest('.mobile-nav-link')) {
           document.getElementById('mobile-menu').classList.add('hidden');
         }
       });
@@ -1673,10 +1536,6 @@
         renderOffers();
       });
 
-      document.getElementById('btn-dismiss-banner').addEventListener('click', () => {
-        document.getElementById('starter-banner').classList.add('hidden');
-      });
-
       // Navigation & Modal triggers
       document.getElementById('btn-mobile-menu').addEventListener('click', () => {
         document.getElementById('mobile-menu').classList.toggle('hidden');
@@ -1685,15 +1544,6 @@
       const openPost = () => document.getElementById('modal-post').classList.remove('hidden');
       document.getElementById('btn-open-post').addEventListener('click', openPost);
       document.getElementById('btn-empty-post').addEventListener('click', openPost);
-
-      const openSeo = () => {
-        document.getElementById('mobile-menu').classList.add('hidden');
-        renderSeoTab();
-        document.getElementById('modal-seo').classList.remove('hidden');
-      };
-      document.getElementById('btn-seo-toolkit').addEventListener('click', openSeo);
-      document.getElementById('btn-seo-toolkit-mobile').addEventListener('click', openSeo);
-      document.getElementById('btn-footer-seo').addEventListener('click', openSeo);
 
       document.getElementById('btn-saved-drawer').addEventListener('click', () => {
         renderSavedDrawer();
@@ -1787,7 +1637,7 @@
       // Escape key closes open modals/drawers
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
-          ['modal-guide', 'modal-post', 'modal-compare', 'modal-seo', 'drawer-saved'].forEach(id => {
+          ['modal-guide', 'modal-post', 'modal-compare', 'drawer-saved'].forEach(id => {
             document.getElementById(id).classList.add('hidden');
           });
         }
