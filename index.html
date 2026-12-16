@@ -1,571 +1,1830 @@
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Primary SEO Meta Tags -->
-  <title>MyReferralCode — Verified Referral Codes, Invite Links &amp; Signup Bonuses</title>
-  <meta
-    name="description"
-    content="Find and share verified referral codes, invite links, and signup bonuses for fintech, shopping, food delivery, travel, and investing apps on MyReferralCode."
-  />
+  <title>MyReferralCode — Verified Referral Codes, Invite Links &amp; Signup Bonuses (2026)</title>
+  <meta name="description" content="Find community-verified referral codes, working invite links, and step-by-step signup bonus guides for top UPI, fintech, investing, AI, shopping, and delivery apps on MyReferralCode." />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://myreferralcode.com/" />
 
-  <!-- Open Graph / Social Sharing Tags -->
-  <meta property="og:site_name" content="MyReferralCode" />
-  <meta property="og:title" content="MyReferralCode — Verified Referral Codes &amp; Invite Links" />
-  <meta
-    property="og:description"
-    content="Discover active app referral codes and signup rewards or share your own code with the community."
-  />
-  <meta property="og:url" content="https://myreferralcode.com/" />
+  <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="website" />
-
-  <!-- Twitter Card Tags -->
+  <meta property="og:url" content="https://myreferralcode.com/" />
+  <meta property="og:site_name" content="MyReferralCode" />
+  <meta property="og:title" content="MyReferralCode — Verified Referral Codes &amp; Signup Bonuses" />
+  <meta property="og:description" content="Copy tested referral codes, compare welcome bonuses, calculate cashback savings, and share your own invite links." />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="MyReferralCode — Verified Referral Codes &amp; Invite Links" />
-  <meta
-    name="twitter:description"
-    content="Discover active app referral codes and signup rewards or share your own code with the community."
-  />
+  <meta name="twitter:title" content="MyReferralCode — Verified Referral Codes &amp; Signup Bonuses" />
+  <meta name="twitter:description" content="Community-verified referral codes with live success rates and step-by-step redemption guides." />
 
-  <!-- Structured Data (JSON-LD) for Search Engines -->
-  <script type="application/ld+json">
+  <!-- Fonts & Libraries -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Structured Data (JSON-LD) for Google Rich Results & AI Overviews -->
+  <script id="seo-jsonld" type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "MyReferralCode",
-    "alternateName": "My Referral Code",
-    "url": "https://myreferralcode.com/",
-    "description": "Community directory of verified referral codes, invite links, and app signup bonuses."
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://myreferralcode.com/#website",
+        "url": "https://myreferralcode.com/",
+        "name": "MyReferralCode",
+        "description": "Community-verified referral codes, invite links, and step-by-step signup bonus guides.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://myreferralcode.com/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://myreferralcode.com/#organization",
+        "name": "MyReferralCode",
+        "url": "https://myreferralcode.com/"
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Redeem a Referral Code for a Welcome Bonus",
+        "description": "Step-by-step guide to applying a verified referral code during new account registration so you do not miss your signup cashback or discount.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Pick a verified code",
+            "text": "Search for your target app on MyReferralCode and choose a listing with a 90%+ community verification score."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Copy code or open invite link",
+            "text": "Copy the referral code in one click or install the app directly via the referral invite link before creating an account."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Enter during signup & complete qualifying step",
+            "text": "Paste the code in the referral field during registration and complete any minimum first transaction or wallet top-up required by the app."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does MyReferralCode verify working referral codes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every listing tracks real-time community Worked and Expired votes to compute a live Success Rate percentage alongside a last-verified timestamp, keeping active codes at the top."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did a referral code not apply to my account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most apps restrict referral codes to brand-new users registering with a new phone number or email, and require entering the code before completing signup or before your first qualifying order."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I submit my own referral code on MyReferralCode?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Click Post a Code, enter your app name, category, referral code, invite link, and bonus terms to publish your offer to the directory."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are referral bonuses guaranteed to stay the same?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. App publishers can update cashback amounts, minimum spend thresholds, or expiration rules at any time, so always confirm the active offer inside the app before paying."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              900: '#064e3b'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-    body { font-family: 'Inter', sans-serif; }
+    body { font-family: 'Inter', system-ui, sans-serif; background-color: #f8fafc; color: #0f172a; }
     .code-font { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-card { animation: fadeSlideUp 0.25s ease-out both; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+<body class="antialiased selection:bg-emerald-100 selection:text-emerald-900">
 
-  <!-- Navbar -->
-  <header class="sticky top-0 z-30 bg-white/80 backdrop-blur-md border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-2.5">
-        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-sm">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition">
           <i data-lucide="ticket-percent" class="w-5 h-5"></i>
         </div>
-        <span class="text-xl font-extrabold tracking-tight text-slate-900">
-          MyReferral<span class="text-indigo-600">Code</span>
-        </span>
+        <div class="leading-tight">
+          <span class="font-extrabold text-slate-900 tracking-tight text-base sm:text-lg block">MyReferralCode</span>
+          <span class="text-[11px] font-medium text-emerald-700 hidden sm:block">myreferralcode.com</span>
+        </div>
       </a>
-      <button
-        type="button"
-        onclick="openModal()"
-        class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition cursor-pointer"
-      >
-        <i data-lucide="plus" class="w-4 h-4"></i>
-        Post a Code
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#directory" class="hover:text-emerald-700 transition">Explore Codes</a>
+        <a href="#calculator" class="hover:text-emerald-700 transition">Savings Calculator</a>
+        <a href="#comparison" class="hover:text-emerald-700 transition">Top Bonuses</a>
+        <a href="#faq" class="hover:text-emerald-700 transition">FAQ</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-seo-toolkit" type="button" class="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200/80 transition" title="Inspect SEO Schema &amp; AI Overview Toolkit">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>SEO &amp; AI Hub</span>
+        </button>
+
+        <button id="btn-saved-drawer" type="button" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition" aria-label="Open saved codes">
+          <i data-lucide="bookmark" class="w-4 h-4 text-emerald-600"></i>
+          <span class="hidden sm:inline">Saved</span>
+          <span id="saved-count-badge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold bg-emerald-600 text-white">0</span>
+        </button>
+
+        <button id="btn-open-post" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>Post a Code</span>
+        </button>
+
+        <button id="btn-mobile-menu" type="button" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2">
+      <a href="#directory" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">Explore Codes</a>
+      <a href="#calculator" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">Savings Calculator</a>
+      <a href="#comparison" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">Top Bonuses Table</a>
+      <a href="#faq" class="mobile-nav-link block py-1.5 text-sm font-medium text-slate-700 hover:text-emerald-700">FAQ &amp; Guides</a>
+      <button id="btn-seo-toolkit-mobile" type="button" class="w-full mt-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 border border-indigo-200">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        <span>Open SEO &amp; AI Overview Toolkit</span>
       </button>
     </div>
   </header>
 
-  <!-- Config Warning Banner -->
-  <div id="configBanner" class="hidden bg-amber-50 border-b border-amber-200 px-4 py-3 text-center text-sm text-amber-900">
-    <strong>Setup incomplete:</strong> Paste your <code>SUPABASE_URL</code> and <code>SUPABASE_ANON_KEY</code> inside <code>index.html</code> to load live codes.
-  </div>
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-slate-900 via-slate-900 to-emerald-950 text-white pt-12 pb-14 sm:pt-16 sm:pb-20">
+      <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(circle at 20% 20%, #10b981 0%, transparent 45%), radial-gradient(circle at 80% 30%, #6366f1 0%, transparent 40%);"></div>
+      <div class="relative max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Live Community Verification &bull; Updated Daily for 2026</span>
+        </div>
 
-  <!-- Hero Section -->
-  <section class="bg-white border-b border-slate-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-16 text-center">
-      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 mb-4">
-        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Verified &amp; Community-Powered Rewards
-      </span>
-      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 mb-4">
-        Find &amp; Share Referral Codes for Top Apps
-      </h1>
-      <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto mb-8">
-        Looking for a referral code or invite link for cashback, welcome bonuses, or discounts? Browse community-upvoted codes below or share your own.
-      </p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-white">
+          Verified Referral Codes &amp; <span class="text-emerald-400">Instant Signup Bonuses</span>
+        </h1>
+        <p class="mt-4 text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+          Search tested invite codes with live working rates, step-by-step redemption guides, and side-by-side bonus comparisons—or publish your own referral code in seconds.
+        </p>
 
-      <!-- Search Bar -->
-      <div class="max-w-xl mx-auto relative">
-        <label for="searchInput" class="sr-only">Search apps or referral codes</label>
-        <i data-lucide="search" class="w-5 h-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
-        <input
-          id="searchInput"
-          type="search"
-          placeholder="Search apps (e.g., CRED, Uber, Zepto, Groww)..."
-          oninput="renderCodes()"
-          class="w-full pl-12 pr-4 py-3.5 rounded-2xl border border-slate-300 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 text-sm sm:text-base shadow-sm transition"
-        />
-      </div>
-    </div>
-  </section>
+        <!-- Search Bar -->
+        <div class="mt-8 max-w-2xl mx-auto">
+          <div class="relative flex items-center bg-white rounded-2xl shadow-xl p-1.5 focus-within:ring-2 focus-within:ring-emerald-400">
+            <i data-lucide="search" class="w-5 h-5 text-slate-400 ml-3 shrink-0"></i>
+            <input id="search-input" type="search" placeholder="Search apps, codes, or rewards (e.g. UPI, AI, Milk, Investing)..." class="w-full px-3 py-2.5 text-sm sm:text-base text-slate-900 placeholder:text-slate-400 bg-transparent focus:outline-none" />
+            <button id="btn-clear-search" type="button" class="hidden px-2.5 py-1.5 text-xs font-semibold text-slate-500 hover:text-slate-800">Clear</button>
+          </div>
+          <div class="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs">
+            <span class="text-slate-400">Trending:</span>
+            <button type="button" class="quick-search px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 transition" data-query="UPI">UPI Cashback</button>
+            <button type="button" class="quick-search px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 transition" data-query="AI">AI Tools</button>
+            <button type="button" class="quick-search px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 transition" data-query="Investing">Investing</button>
+            <button type="button" class="quick-search px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 transition" data-query="Organic">Subscriptions</button>
+          </div>
+        </div>
 
-  <!-- Main Content -->
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex-1 w-full">
-    <section aria-label="Referral Codes Directory">
-      <h2 class="sr-only">Latest App Referral Codes</h2>
-
-      <!-- Category Pills -->
-      <div id="categoryBar" class="flex items-center gap-2 overflow-x-auto pb-4 mb-6"></div>
-
-      <!-- Stats / Sort Bar -->
-      <div class="flex items-center justify-between mb-6 gap-3">
-        <p id="resultCount" class="text-sm font-medium text-slate-500">Loading codes...</p>
-        <label class="sr-only" for="sortSelect">Sort referral codes</label>
-        <select
-          id="sortSelect"
-          onchange="renderCodes()"
-          class="text-sm bg-white border border-slate-200 rounded-lg px-3 py-1.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
-        >
-          <option value="newest">Newest First</option>
-          <option value="popular">Most Upvoted</option>
-        </select>
-      </div>
-
-      <!-- Loading State -->
-      <div id="loadingState" class="text-center py-16 text-slate-500 text-sm">
-        Fetching latest referral codes...
-      </div>
-
-      <!-- Referral Cards Grid -->
-      <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-
-      <!-- Empty State -->
-      <div id="emptyState" class="hidden text-center py-16 bg-white rounded-2xl border border-dashed border-slate-300">
-        <i data-lucide="search-x" class="w-10 h-10 text-slate-400 mx-auto mb-3"></i>
-        <h3 class="text-lg font-bold text-slate-800">No referral codes found</h3>
-        <p class="text-sm text-slate-500 mt-1 mb-5">Try a different search term or be the first to post a code for this app.</p>
-        <button
-          type="button"
-          onclick="openModal()"
-          class="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition cursor-pointer"
-        >
-          <i data-lucide="plus" class="w-4 h-4"></i> Post a Code
-        </button>
+        <!-- Dynamic Trust Metrics -->
+        <div class="mt-10 grid grid-cols-3 gap-3 sm:gap-6 max-w-xl mx-auto pt-6 border-t border-white/10">
+          <div>
+            <div id="stat-total-offers" class="text-xl sm:text-2xl font-extrabold text-white">0</div>
+            <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Active Offers</div>
+          </div>
+          <div>
+            <div id="stat-avg-rate" class="text-xl sm:text-2xl font-extrabold text-emerald-400">0%</div>
+            <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Avg. Success Rate</div>
+          </div>
+          <div>
+            <div id="stat-total-votes" class="text-xl sm:text-2xl font-extrabold text-indigo-300">0</div>
+            <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Community Checks</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Helpful SEO Info Block for Visitors & Search Engines -->
-    <section aria-labelledby="howItWorksHeading" class="mt-14 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8">
-      <h2 id="howItWorksHeading" class="text-xl font-bold text-slate-900 mb-3">
-        How MyReferralCode Helps You Save on Signups
-      </h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-slate-600 leading-relaxed">
-        <div>
-          <h3 class="font-semibold text-slate-900 mb-1">1. Search by App or Category</h3>
-          <p>Filter referral codes across fintech, UPI, food delivery, travel, shopping, and investing apps to find active welcome offers.</p>
-        </div>
-        <div>
-          <h3 class="font-semibold text-slate-900 mb-1">2. Copy &amp; Upvote Working Codes</h3>
-          <p>Copy a referral code in one click and upvote codes that worked for you so the most reliable options stay near the top.</p>
-        </div>
-        <div>
-          <h3 class="font-semibold text-slate-900 mb-1">3. Share Your Own Invite Code</h3>
-          <p>Post your personal app referral code or invite link so new users get a signup bonus while you earn referral rewards.</p>
+    <!-- Directory Section -->
+    <section id="directory" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <!-- Category Pills & Controls -->
+      <div class="flex flex-col gap-4 mb-6">
+        <div id="category-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Filter by category"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 bg-white p-3.5 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex flex-wrap items-center gap-3">
+            <span id="results-count" class="text-sm font-semibold text-slate-700">Showing 0 offers</span>
+            <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-slate-700 cursor-pointer select-none pl-3 border-l border-slate-200">
+              <input id="toggle-verified-only" type="checkbox" class="w-4 h-4 rounded text-emerald-600 focus:ring-emerald-500 border-slate-300" />
+              <span>90%+ Verified Only</span>
+            </label>
+          </div>
+
+          <div class="flex items-center gap-2.5">
+            <label for="sort-select" class="text-xs font-medium text-slate-500 hidden sm:inline">Sort:</label>
+            <select id="sort-select" class="text-xs sm:text-sm font-medium text-slate-700 bg-slate-50 border border-slate-200 rounded-lg px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+              <option value="rate">Highest Success Rate</option>
+              <option value="votes">Most Verified</option>
+              <option value="value">Highest Bonus Value</option>
+              <option value="newest">Newest First</option>
+            </select>
+          </div>
         </div>
       </div>
+
+      <!-- Starter Template Notice (Dismissible) -->
+      <div id="starter-banner" class="mb-6 flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs sm:text-sm">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0"></i>
+          <span><strong>Starter Catalog Loaded:</strong> Sample codes are shown for preview. Post your own codes, import JSON, or connect Supabase in the <strong>SEO &amp; AI Hub</strong>.</span>
+        </div>
+        <button id="btn-dismiss-banner" type="button" class="text-xs font-semibold text-amber-800 hover:underline shrink-0">Dismiss</button>
+      </div>
+
+      <!-- Offer Cards Grid -->
+      <div id="offers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden text-center py-16 bg-white rounded-2xl border border-dashed border-slate-300">
+        <div class="w-12 h-12 rounded-full bg-slate-100 text-slate-400 mx-auto flex items-center justify-center mb-3">
+          <i data-lucide="search-x" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-base font-bold text-slate-900">No matching referral codes found</h3>
+        <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">Try clearing your filters or be the first to submit a working referral code for this app.</p>
+        <div class="mt-4 flex items-center justify-center gap-3">
+          <button id="btn-reset-filters" type="button" class="px-4 py-2 rounded-lg text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">Reset Filters</button>
+          <button id="btn-empty-post" type="button" class="px-4 py-2 rounded-lg text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 transition">Post a Code</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Bonus Savings Calculator -->
+    <section id="calculator" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="p-6 sm:p-8 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Interactive Tool</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2">Welcome Bonus &amp; Referral Earnings Calculator</h2>
+            <p class="text-sm text-slate-500 mt-1">Select apps you plan to join and estimate how much you can save—plus what you earn by inviting friends.</p>
+          </div>
+          <div class="inline-flex rounded-xl bg-slate-100 p-1 self-start">
+            <button id="curr-inr" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm">INR (₹)</button>
+            <button id="curr-usd" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900">USD ($)</button>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: App Selection & Slider -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <div class="flex items-center justify-between mb-2.5">
+                <label class="text-sm font-bold text-slate-800">1. Choose apps you want to sign up for</label>
+                <button id="btn-calc-select-all" type="button" class="text-xs font-semibold text-emerald-700 hover:underline">Toggle All</button>
+              </div>
+              <div id="calc-app-chips" class="flex flex-wrap gap-2"></div>
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
+              <div class="flex items-center justify-between mb-2">
+                <label for="calc-friends-slider" class="text-sm font-bold text-slate-800">2. Friends you plan to invite per app</label>
+                <span id="calc-friends-label" class="text-sm font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">3 friends</span>
+              </div>
+              <input id="calc-friends-slider" type="range" min="0" max="20" value="3" class="w-full accent-emerald-600 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>0 (Signup only)</span>
+                <span>10 friends</span>
+                <span>20 friends</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Breakdown -->
+          <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 space-y-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Estimated Total Value</span>
+              <span id="calc-selected-count" class="text-xs text-emerald-300 font-medium">0 apps selected</span>
+            </div>
+            <div id="calc-total-value" class="text-3xl sm:text-4xl font-extrabold text-emerald-400">₹0</div>
+
+            <div class="space-y-3 pt-3 border-t border-white/10">
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-300">Your Signup Welcome Bonuses</span>
+                  <span id="calc-signup-val" class="font-bold text-white">₹0</span>
+                </div>
+                <div class="w-full h-2 bg-white/10 rounded-full overflow-hidden">
+                  <div id="calc-signup-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-300">Your Friend Referral Earnings</span>
+                  <span id="calc-refer-val" class="font-bold text-white">₹0</span>
+                </div>
+                <div class="w-full h-2 bg-white/10 rounded-full overflow-hidden">
+                  <div id="calc-refer-bar" class="h-full bg-indigo-400 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Estimates are based on listed reward values and assume each friend completes the app's qualifying first transaction.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Structured Comparison Table (Optimized for Google Featured Snippets & AI Overviews) -->
+    <section id="comparison" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="mb-5">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Quick Reference: Top Verified Referral Offers (2026)</h2>
+        <p class="text-sm text-slate-600 mt-1">Structured summary of active welcome bonuses, minimum qualifying steps, and live verification scores.</p>
+      </div>
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[640px]">
+          <thead>
+            <tr class="bg-slate-50 border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500">
+              <th class="py-3.5 px-4">App / Platform</th>
+              <th class="py-3.5 px-4">Category</th>
+              <th class="py-3.5 px-4">New User Bonus</th>
+              <th class="py-3.5 px-4">Min. Requirement</th>
+              <th class="py-3.5 px-4">Success Rate</th>
+              <th class="py-3.5 px-4 text-right">Code</th>
+            </tr>
+          </thead>
+          <tbody id="summary-table-body" class="divide-y divide-slate-100 text-sm"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">How MyReferralCode Works</h2>
+        <p class="text-sm text-slate-600 mt-1">Simple, transparent, and community-tested so you never waste time on expired promo codes.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 font-extrabold flex items-center justify-center mb-4">1</div>
+          <h3 class="font-bold text-slate-900">Find a Verified Offer</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Filter by category or sort by Highest Success Rate to spot active referral codes tested recently by real users.</p>
+        </article>
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 font-extrabold flex items-center justify-center mb-4">2</div>
+          <h3 class="font-bold text-slate-900">Follow the Redemption Guide</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Open any card's step-by-step guide to check eligibility, minimum recharge/order rules, and where to enter the code during signup.</p>
+        </article>
+        <article class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 font-extrabold flex items-center justify-center mb-4">3</div>
+          <h3 class="font-bold text-slate-900">Verify &amp; Share Your Own</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">Vote Worked or Expired to keep scores accurate, and publish your own invite code so new signups earn while you get rewarded.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Structured FAQ Section (Matches FAQPage JSON-LD for AI Overviews) -->
+    <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 pb-20">
+      <div class="text-center mb-8">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">Frequently Asked Questions</h2>
+        <p class="text-sm text-slate-600 mt-1">Direct answers about using, verifying, and submitting referral codes on MyReferralCode.</p>
+      </div>
+      <div id="faq-list" class="space-y-3"></div>
     </section>
   </main>
 
+  <!-- Floating Compare Tray -->
+  <div id="compare-tray" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-xl bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-2xl border border-slate-700 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <span id="compare-tray-count" class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-emerald-500 text-slate-950 font-extrabold text-xs shrink-0">0</span>
+      <span id="compare-tray-names" class="text-xs sm:text-sm font-medium text-slate-200 truncate">Select up to 3 offers to compare</span>
+    </div>
+    <div class="flex items-center gap-2 shrink-0">
+      <button id="btn-clear-compare" type="button" class="px-2.5 py-1.5 text-xs font-semibold text-slate-300 hover:text-white">Clear</button>
+      <button id="btn-open-compare" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition">Compare Now</button>
+    </div>
+  </div>
+
   <!-- Footer -->
-  <footer class="bg-white border-t border-slate-200 py-6 mt-12">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <p>© 2026 MyReferralCode. All rights reserved.</p>
-      <p>Codes are submitted by users and may include referral links. Always verify terms inside the app.</p>
+  <footer class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500">
+      <div>
+        <strong class="text-slate-800">MyReferralCode</strong> &copy; 2026 &mdash; All rights reserved.
+        <p class="text-xs text-slate-400 mt-1">Offers are user-submitted and may contain referral links. Always verify active terms inside the official app.</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="btn-footer-seo" type="button" class="font-semibold text-indigo-600 hover:underline">SEO &amp; AI Overview Hub</button>
+        <a href="#directory" class="hover:text-slate-800">Directory</a>
+        <a href="#faq" class="hover:text-slate-800">FAQ</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Post a Code Modal -->
-  <div id="postModal" onclick="handleBackdropClick(event)" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4">
-    <div class="bg-white rounded-2xl shadow-xl max-w-md w-full p-6 relative max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between mb-5">
-        <h2 class="text-xl font-bold text-slate-900">Post a Referral Code</h2>
-        <button type="button" onclick="closeModal()" aria-label="Close modal" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg cursor-pointer">
+  <!-- MODAL 1: Step-by-Step Guide & Terms -->
+  <div id="modal-guide" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white/95 backdrop-blur px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div id="guide-icon" class="w-10 h-10 rounded-xl flex items-center justify-center text-white font-bold text-sm"></div>
+          <div>
+            <h3 id="guide-title" class="font-extrabold text-slate-900 text-lg leading-tight">App Guide</h3>
+            <span id="guide-category" class="text-xs font-medium text-slate-500">Category</span>
+          </div>
+        </div>
+        <button data-close="modal-guide" type="button" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Close guide">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
+      <div id="guide-body" class="p-6 space-y-5"></div>
+    </div>
+  </div>
 
-      <form id="referralForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+  <!-- MODAL 2: Post a Referral Code -->
+  <div id="modal-post" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="post-modal-title">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white/95 backdrop-blur px-6 py-4 border-b border-slate-100 flex items-center justify-between">
         <div>
-          <label for="appName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">App Name *</label>
-          <input id="appName" required maxlength="60" placeholder="e.g., CRED, Uber, Zepto" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <h3 id="post-modal-title" class="font-extrabold text-slate-900 text-lg">Post a Referral Code</h3>
+          <p class="text-xs text-slate-500">Share your invite code and help new users unlock signup rewards.</p>
         </div>
-
-        <div class="grid grid-cols-2 gap-3">
+        <button data-close="modal-post" type="button" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Close modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="post-form" class="p-6 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label for="appCategory" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Category *</label>
-            <select id="appCategory" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <label for="f-app" class="block text-xs font-bold text-slate-700 mb-1">App / Brand Name *</label>
+            <input id="f-app" required type="text" placeholder="e.g. Cred, Groww, Zepto" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label for="f-category" class="block text-xs font-bold text-slate-700 mb-1">Category *</label>
+            <select id="f-category" required class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
               <option value="Fintech & UPI">Fintech &amp; UPI</option>
-              <option value="Food & Delivery">Food &amp; Delivery</option>
-              <option value="Travel & Rides">Travel &amp; Rides</option>
-              <option value="Shopping">Shopping</option>
               <option value="Investing">Investing</option>
-              <option value="Other">Other</option>
+              <option value="AI & SaaS">AI &amp; SaaS</option>
+              <option value="Food & Delivery">Food &amp; Delivery</option>
+              <option value="Shopping">Shopping</option>
+              <option value="Travel & Rides">Travel &amp; Rides</option>
+              <option value="Subscriptions">Subscriptions</option>
             </select>
           </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label for="refCode" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Referral Code *</label>
-            <input id="refCode" required maxlength="40" placeholder="e.g., SAVE250" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm code-font uppercase focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <label for="f-code" class="block text-xs font-bold text-slate-700 mb-1">Referral Code *</label>
+            <input id="f-code" required type="text" placeholder="e.g. SAVE250" class="w-full px-3 py-2 text-sm code-font uppercase border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label for="f-value" class="block text-xs font-bold text-slate-700 mb-1">Est. Bonus Value (₹) *</label>
+            <input id="f-value" required type="number" min="0" step="10" value="200" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
           </div>
         </div>
 
         <div>
-          <label for="rewardText" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">What does the user get? *</label>
-          <input id="rewardText" required maxlength="180" placeholder="e.g., Get ₹250 cashback on your first payment" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <label for="f-benefit" class="block text-xs font-bold text-slate-700 mb-1">What does the new user get? *</label>
+          <input id="f-benefit" required type="text" placeholder="e.g. Flat ₹200 cashback on first order" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="f-referrer" class="block text-xs font-bold text-slate-700 mb-1">Referrer Reward (Optional)</label>
+            <input id="f-referrer" type="text" placeholder="e.g. ₹150 per invite" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label for="f-min" class="block text-xs font-bold text-slate-700 mb-1">Minimum Requirement</label>
+            <input id="f-min" type="text" placeholder="e.g. First order of ₹500+" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="f-link" class="block text-xs font-bold text-slate-700 mb-1">Invite Link (Optional)</label>
+            <input id="f-link" type="url" placeholder="https://..." class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
+          <div>
+            <label for="f-author" class="block text-xs font-bold text-slate-700 mb-1">Your Name *</label>
+            <input id="f-author" required type="text" placeholder="e.g. Aarav" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+          </div>
         </div>
 
         <div>
-          <label for="refLink" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Referral Link (Optional)</label>
-          <input id="refLink" type="url" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          <label for="f-steps" class="block text-xs font-bold text-slate-700 mb-1">Quick How-to-Apply Tip (Optional)</label>
+          <textarea id="f-steps" rows="2" placeholder="Enter code during signup before completing KYC or first payment." class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
         </div>
 
-        <div>
-          <label for="authorName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Your Name *</label>
-          <input id="authorName" required maxlength="50" placeholder="e.g., Aarav K." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+        <div class="pt-2 flex items-center justify-end gap-2">
+          <button data-close="modal-post" type="button" class="px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:bg-slate-100">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition">Publish Referral Code</button>
         </div>
-
-        <button id="submitBtn" type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 disabled:opacity-60 text-white font-semibold py-3 rounded-xl shadow-sm transition cursor-pointer mt-2">
-          Publish Referral Code
-        </button>
       </form>
     </div>
   </div>
 
+  <!-- MODAL 3: Side-by-Side Comparison -->
+  <div id="modal-compare" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white/95 backdrop-blur px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div>
+          <h3 id="compare-modal-title" class="font-extrabold text-slate-900 text-lg">Side-by-Side Offer Comparison</h3>
+          <p class="text-xs text-slate-500">Compare signup bonuses, minimum requirements, and live verification rates.</p>
+        </div>
+        <button data-close="modal-compare" type="button" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Close comparison">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="compare-body" class="p-6 overflow-x-auto"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: Owner SEO & AI Overview Toolkit -->
+  <div id="modal-seo" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="seo-modal-title">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white/95 backdrop-blur px-6 py-4 border-b border-slate-100 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 id="seo-modal-title" class="font-extrabold text-slate-900 text-lg">SEO &amp; Google AI Overview Toolkit</h3>
+            <p class="text-xs text-slate-500">Deployment assets &amp; structured data tailored for myreferralcode.com</p>
+          </div>
+        </div>
+        <button data-close="modal-seo" type="button" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Close SEO toolkit">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="px-6 pt-4 border-b border-slate-200 flex gap-2 overflow-x-auto no-scrollbar">
+        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-indigo-600 text-indigo-700 whitespace-nowrap" data-tab="playbook">Page 1 &amp; AI Overview Checklist</button>
+        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap" data-tab="schema">Live JSON-LD Schema</button>
+        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap" data-tab="crawl">robots.txt &amp; sitemap.xml</button>
+        <button type="button" class="seo-tab px-3.5 py-2 text-xs font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800 whitespace-nowrap" data-tab="data">Export / Import JSON</button>
+      </div>
+
+      <div id="seo-tab-content" class="p-6 text-sm space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- DRAWER: Saved Codes Vault -->
+  <div id="drawer-saved" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex justify-end" role="dialog" aria-modal="true" aria-labelledby="saved-drawer-title">
+    <div class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col">
+      <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 id="saved-drawer-title" class="font-extrabold text-slate-900 text-lg">Saved Codes Vault</h3>
+          <p class="text-xs text-slate-500">Track codes you want to redeem next.</p>
+        </div>
+        <button data-close="drawer-saved" type="button" class="p-2 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Close saved vault">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="saved-list-body" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-slate-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-lg">
-    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
-    <span id="toastMessage">Copied to clipboard!</span>
+  <div id="toast" class="pointer-events-none fixed bottom-6 right-6 z-50 translate-y-4 opacity-0 transition-all duration-200 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl flex items-center gap-2.5 text-sm font-medium border border-slate-700">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+    <span id="toast-message">Copied to clipboard!</span>
   </div>
 
   <script>
-    const SUPABASE_URL = "https://jefqeklnrbyrkikfjuud.supabase.co";
-    const SUPABASE_ANON_KEY = "sb_publishable_H3m4TX6seo3AfiKF7txnkw_iGG1XrMv";
+    // =========================================================================
+    // OPTIONAL SUPABASE CONFIG (For Live Production Deployment on myreferralcode.com)
+    // Leave empty to run with built-in starter catalog + browser persistence.
+    // =========================================================================
+    const SUPABASE_CONFIG = {
+      url: '',
+      anonKey: ''
+    };
 
-    const CATEGORIES = ["All", "Fintech & UPI", "Food & Delivery", "Travel & Rides", "Shopping", "Investing", "Other"];
-    let selectedCategory = "All";
-    let codes = [];
-    let upvotedIds = [];
-    let db = null;
+    const STORAGE_KEY = 'mrc_state_v2';
+    const CATEGORIES = ['All', 'Fintech & UPI', 'Investing', 'AI & SaaS', 'Food & Delivery', 'Shopping', 'Travel & Rides', 'Subscriptions'];
+
+    const STARTER_OFFERS = [
+      {
+        id: 'mrc-1',
+        app: 'PayPulse UPI',
+        category: 'Fintech & UPI',
+        code: 'MRC-UPI250',
+        benefit: 'Get ₹250 cashback on your first UPI bill payment',
+        valueInr: 250,
+        referrerBonus: '₹150 per friend',
+        referrerValueInr: 150,
+        minReq: 'First bill payment of ₹500+ within 7 days',
+        link: 'https://myreferralcode.com/?ref=paypulse',
+        author: 'Rohan M.',
+        verifiedYes: 142,
+        verifiedNo: 6,
+        copies: 384,
+        lastVerified: '2026-12-16',
+        color: 'from-emerald-500 to-teal-600',
+        steps: [
+          'Download the app and register with a brand-new mobile number.',
+          'Tap "Have a Referral Code?" on the welcome screen and paste MRC-UPI250.',
+          'Link your bank account via UPI and complete your first ₹500+ bill payment.',
+          'Cashback credits to your rewards wallet within 24 hours.'
+        ]
+      },
+      {
+        id: 'mrc-2',
+        app: 'WealthMint Broking',
+        category: 'Investing',
+        code: 'MRC-INV500',
+        benefit: '₹500 zero-brokerage credit + ₹0 AMC for Year 1',
+        valueInr: 500,
+        referrerBonus: '₹300 per KYC',
+        referrerValueInr: 300,
+        minReq: 'Complete Aadhaar e-KYC and 1st equity/MF order',
+        link: 'https://myreferralcode.com/?ref=wealthmint',
+        author: 'Priya S.',
+        verifiedYes: 98,
+        verifiedNo: 4,
+        copies: 215,
+        lastVerified: '2026-12-15',
+        color: 'from-indigo-500 to-blue-600',
+        steps: [
+          'Open the signup link and verify your PAN & mobile number.',
+          'Enter code MRC-INV500 in the referral box before e-Sign.',
+          'Place your first mutual fund SIP or stock order to unlock ₹500 credit.'
+        ]
+      },
+      {
+        id: 'mrc-3',
+        app: 'PromptFlow AI',
+        category: 'AI & SaaS',
+        code: 'MRC-AI1000',
+        benefit: '1,000 bonus Pro AI credits + 14-day Pro trial',
+        valueInr: 800,
+        referrerBonus: '500 Pro credits',
+        referrerValueInr: 400,
+        minReq: 'Redeem within 48 hours of creating a new account',
+        link: 'https://myreferralcode.com/?ref=promptflow',
+        author: 'Vikram K.',
+        verifiedYes: 176,
+        verifiedNo: 9,
+        copies: 512,
+        lastVerified: '2026-12-16',
+        color: 'from-violet-500 to-purple-600',
+        steps: [
+          'Create a free account using your email address.',
+          'Navigate to Settings > Billing > Redeem Invite Code within 48 hours.',
+          'Paste MRC-AI1000 and click Apply to instantly add 1,000 Pro credits.'
+        ]
+      },
+      {
+        id: 'mrc-4',
+        app: 'FarmPure Organic',
+        category: 'Subscriptions',
+        code: 'MRC-MILK250',
+        benefit: '₹250 extra wallet credit on first organic milk recharge',
+        valueInr: 250,
+        referrerBonus: '₹200 wallet credit',
+        referrerValueInr: 200,
+        minReq: 'First wallet top-up of ₹500 or more',
+        link: 'https://myreferralcode.com/?ref=farmpure',
+        author: 'Ananya R.',
+        verifiedYes: 84,
+        verifiedNo: 5,
+        copies: 190,
+        lastVerified: '2026-12-14',
+        color: 'from-green-500 to-emerald-700',
+        steps: [
+          'Install the app and check PIN code serviceability.',
+          'Enter MRC-MILK250 during registration (cannot be added later).',
+          'Recharge your wallet with ₹500+ to see ₹750 total usable balance.'
+        ]
+      },
+      {
+        id: 'mrc-5',
+        app: 'SwiftBite Delivery',
+        category: 'Food & Delivery',
+        code: 'MRC-FOOD150',
+        benefit: 'Flat ₹150 off + Free Delivery on first 2 orders',
+        valueInr: 150,
+        referrerBonus: '₹100 voucher',
+        referrerValueInr: 100,
+        minReq: 'Minimum cart value of ₹299 on first order',
+        link: 'https://myreferralcode.com/?ref=swiftbite',
+        author: 'Karthik N.',
+        verifiedYes: 67,
+        verifiedNo: 8,
+        copies: 245,
+        lastVerified: '2026-12-13',
+        color: 'from-orange-500 to-rose-600',
+        steps: [
+          'Sign up with a new phone number.',
+          'Add items worth ₹299+ to your cart and open Apply Coupon.',
+          'Enter MRC-FOOD150 before checkout to claim ₹150 instant discount.'
+        ]
+      },
+      {
+        id: 'mrc-6',
+        app: 'AquaSmart Purifier',
+        category: 'Subscriptions',
+        code: 'MRC-PURE100',
+        benefit: 'Flat ₹100 off your first smart purifier subscription',
+        valueInr: 100,
+        referrerBonus: '₹100 bill credit',
+        referrerValueInr: 100,
+        minReq: 'New PAN-India subscriber on first plan payment',
+        link: 'https://myreferralcode.com/?ref=aquasmart',
+        author: 'Meera D.',
+        verifiedYes: 59,
+        verifiedNo: 3,
+        copies: 132,
+        lastVerified: '2026-12-12',
+        color: 'from-cyan-500 to-sky-600',
+        steps: [
+          'Select your preferred water purifier subscription plan.',
+          'Apply referral code MRC-PURE100 at checkout before paying.',
+          'Confirm the ₹100 discount in the order summary.'
+        ]
+      },
+      {
+        id: 'mrc-7',
+        app: 'RideHop Cabs',
+        category: 'Travel & Rides',
+        code: 'MRC-RIDE150',
+        benefit: 'Up to ₹150 off airport & city cab rides (3 rides)',
+        valueInr: 150,
+        referrerBonus: '₹100 ride pass',
+        referrerValueInr: 100,
+        minReq: 'Valid on first 3 completed rides within 14 days',
+        link: 'https://myreferralcode.com/?ref=ridehop',
+        author: 'Siddharth P.',
+        verifiedYes: 48,
+        verifiedNo: 9,
+        copies: 164,
+        lastVerified: '2026-12-10',
+        color: 'from-amber-500 to-orange-600',
+        steps: [
+          'Create a new account and open the Rewards tab.',
+          'Enter MRC-RIDE150 before booking your first ride.',
+          'Discount applies automatically on your next 3 rides.'
+        ]
+      },
+      {
+        id: 'mrc-8',
+        app: 'CartVault Shopping',
+        category: 'Shopping',
+        code: 'MRC-SHOP300',
+        benefit: '₹300 instant discount on electronics & lifestyle',
+        valueInr: 300,
+        referrerBonus: '₹200 store credit',
+        referrerValueInr: 200,
+        minReq: 'Minimum first purchase of ₹1,499',
+        link: 'https://myreferralcode.com/?ref=cartvault',
+        author: 'Neha G.',
+        verifiedYes: 112,
+        verifiedNo: 7,
+        copies: 298,
+        lastVerified: '2026-12-15',
+        color: 'from-pink-500 to-rose-600',
+        steps: [
+          'Register a new shopper account.',
+          'Add eligible items worth ₹1,499+ to your bag.',
+          'Enter MRC-SHOP300 in the referral promo box at checkout.'
+        ]
+      },
+      {
+        id: 'mrc-9',
+        app: 'CloudHost Pro',
+        category: 'AI & SaaS',
+        code: 'MRC-CLOUD200',
+        benefit: '20% extra discount + free domain on annual hosting',
+        valueInr: 1200,
+        referrerBonus: '₹800 affiliate credit',
+        referrerValueInr: 800,
+        minReq: '12-month or longer hosting plan for new users',
+        link: 'https://myreferralcode.com/?ref=cloudhost',
+        author: 'Dev T.',
+        verifiedYes: 73,
+        verifiedNo: 2,
+        copies: 187,
+        lastVerified: '2026-12-16',
+        color: 'from-slate-700 to-slate-900',
+        steps: [
+          'Select any 12-month+ web hosting plan.',
+          'Click "Have a referral code?" in the cart summary.',
+          'Apply MRC-CLOUD200 to unlock the extra 20% discount.'
+        ]
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: 'How does MyReferralCode verify working referral codes?',
+        a: 'Every listing tracks real-time community Worked and Expired votes to compute a live Success Rate percentage alongside a last-verified timestamp, keeping active codes at the top.'
+      },
+      {
+        q: 'Why did a referral code not apply to my account?',
+        a: 'Most apps restrict referral codes to brand-new users registering with a new phone number or email, and require entering the code before completing signup or before your first qualifying order.'
+      },
+      {
+        q: 'Can I submit my own referral code on MyReferralCode?',
+        a: 'Yes. Click Post a Code, enter your app name, category, referral code, invite link, and bonus terms to publish your offer to the directory.'
+      },
+      {
+        q: 'Are referral bonuses guaranteed to stay the same?',
+        a: 'No. App publishers can update cashback amounts, minimum spend thresholds, or expiration rules at any time, so always confirm the active offer inside the app before paying.'
+      }
+    ];
+
+    // App State
+    let state = {
+      offers: [...STARTER_OFFERS],
+      category: 'All',
+      search: '',
+      verifiedOnly: false,
+      sort: 'rate',
+      votes: {},       // { [id]: 'yes' | 'no' }
+      saved: [],       // array of offer IDs
+      redeemed: [],    // array of offer IDs
+      compare: [],     // up to 3 offer IDs
+      calcSelected: ['mrc-1', 'mrc-2', 'mrc-4'],
+      calcFriends: 3,
+      currency: 'INR', // 'INR' | 'USD'
+      seoTab: 'playbook'
+    };
+
+    // Safe localStorage Load / Save
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed.offers) && parsed.offers.length) state.offers = parsed.offers;
+        if (parsed.votes && typeof parsed.votes === 'object') state.votes = parsed.votes;
+        if (Array.isArray(parsed.saved)) state.saved = parsed.saved;
+        if (Array.isArray(parsed.redeemed)) state.redeemed = parsed.redeemed;
+      } catch (e) {
+        // Ignore storage errors in restricted environments
+      }
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          offers: state.offers,
+          votes: state.votes,
+          saved: state.saved,
+          redeemed: state.redeemed
+        }));
+      } catch (e) {
+        // Ignore storage errors
+      }
+    }
+
+    // Helpers
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function getSuccessRate(offer) {
+      const total = (offer.verifiedYes || 0) + (offer.verifiedNo || 0);
+      if (total === 0) return 100;
+      return Math.round((offer.verifiedYes / total) * 100);
+    }
+
+    function formatMoney(inrAmount) {
+      const val = Number(inrAmount) || 0;
+      if (state.currency === 'USD') {
+        const usd = Math.round(val / 84);
+        return '$' + usd.toLocaleString('en-US');
+      }
+      return '₹' + Math.round(val).toLocaleString('en-IN');
+    }
+
+    function getInitials(name) {
+      return (name || 'MR').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+    }
+
     let toastTimer = null;
-
-    try {
-      upvotedIds = JSON.parse(localStorage.getItem("refhub_upvoted")) || [];
-    } catch {
-      upvotedIds = [];
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
     }
 
-    function refreshIcons() {
-      if (window.lucide && typeof window.lucide.createIcons === "function") {
-        window.lucide.createIcons();
-      }
-    }
-
-    if (window.supabase && SUPABASE_URL.startsWith("http") && !SUPABASE_ANON_KEY.startsWith("YOUR_")) {
-      db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-    } else {
-      document.getElementById("configBanner").classList.remove("hidden");
-      document.getElementById("loadingState").classList.add("hidden");
-      document.getElementById("resultCount").textContent = "Database not connected yet";
-    }
-
-    async function fetchCodes() {
-      if (!db) return;
-      document.getElementById("loadingState").classList.remove("hidden");
-      const { data, error } = await db
-        .from("referrals")
-        .select("*")
-        .order("created_at", { ascending: false });
-
-      document.getElementById("loadingState").classList.add("hidden");
-
-      if (error) {
-        document.getElementById("resultCount").textContent = "Could not load codes";
-        showToast("Error loading codes: " + error.message);
-        return;
-      }
-      codes = data || [];
-      renderCodes();
-    }
-
-    function renderCategories() {
-      const bar = document.getElementById("categoryBar");
-      bar.innerHTML = CATEGORIES.map((cat, idx) => {
-        const active = cat === selectedCategory;
-        return `
-          <button
-            type="button"
-            onclick="selectCategoryByIndex(${idx})"
-            class="px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition cursor-pointer ${
-              active
-                ? "bg-slate-900 text-white shadow-sm"
-                : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-100"
-            }"
-          >
-            ${escapeHtml(cat)}
-          </button>
-        `;
-      }).join("");
-    }
-
-    function selectCategoryByIndex(idx) {
-      if (idx >= 0 && idx < CATEGORIES.length) {
-        selectedCategory = CATEGORIES[idx];
-        renderCategories();
-        renderCodes();
-      }
-    }
-
-    function getSafeUrl(url) {
-      if (!url) return "";
-      const trimmed = url.trim();
-      return /^https?:\/\//i.test(trimmed) ? trimmed : "";
-    }
-
-    function renderCodes() {
-      const query = document.getElementById("searchInput").value.trim().toLowerCase();
-      const sortBy = document.getElementById("sortSelect").value;
-
-      let filtered = codes.filter(item => {
-        const matchesCat = selectedCategory === "All" || item.category === selectedCategory;
-        const matchesQuery =
-          (item.app || "").toLowerCase().includes(query) ||
-          (item.code || "").toLowerCase().includes(query) ||
-          (item.reward || "").toLowerCase().includes(query);
-        return matchesCat && matchesQuery;
-      });
-
-      if (sortBy === "popular") {
-        filtered.sort((a, b) => (b.upvotes || 0) - (a.upvotes || 0));
-      } else {
-        filtered.sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
-      }
-
-      document.getElementById("resultCount").textContent =
-        `Showing ${filtered.length} referral ${filtered.length === 1 ? "code" : "codes"}`;
-
-      const grid = document.getElementById("cardsGrid");
-      const empty = document.getElementById("emptyState");
-
-      if (filtered.length === 0) {
-        grid.innerHTML = "";
-        empty.classList.remove("hidden");
-      } else {
-        empty.classList.add("hidden");
-        grid.innerHTML = filtered.map(item => {
-          const isUpvoted = upvotedIds.includes(Number(item.id));
-          const initial = (item.app || "?").charAt(0).toUpperCase();
-          const safeLink = getSafeUrl(item.link);
-          return `
-            <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
-              <div>
-                <div class="flex items-start justify-between gap-3 mb-3">
-                  <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-700 font-extrabold text-lg flex items-center justify-center shrink-0">
-                      ${escapeHtml(initial)}
-                    </div>
-                    <div class="min-w-0">
-                      <h3 class="font-bold text-slate-900 text-base leading-tight truncate">${escapeHtml(item.app)}</h3>
-                      <span class="text-xs font-medium text-slate-500">${escapeHtml(item.category)}</span>
-                    </div>
-                  </div>
-                  <button
-                    type="button"
-                    onclick="toggleUpvote(${Number(item.id)})"
-                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold border transition cursor-pointer shrink-0 ${
-                      isUpvoted
-                        ? "bg-emerald-50 border-emerald-200 text-emerald-700"
-                        : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
-                    }"
-                    title="Mark as working"
-                  >
-                    <i data-lucide="thumbs-up" class="w-3.5 h-3.5"></i>
-                    ${Number(item.upvotes) || 0}
-                  </button>
-                </div>
-
-                <p class="text-sm text-slate-600 mb-4 leading-relaxed">${escapeHtml(item.reward)}</p>
-              </div>
-
-              <div>
-                <div class="flex items-center justify-between bg-slate-50 border border-dashed border-slate-300 rounded-xl px-3.5 py-2.5 mb-3">
-                  <span class="code-font font-bold text-slate-900 tracking-wider text-sm truncate mr-2">${escapeHtml(item.code)}</span>
-                  <button
-                    type="button"
-                    onclick="copyCodeById(${Number(item.id)})"
-                    class="inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition shrink-0 cursor-pointer"
-                  >
-                    <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy
-                  </button>
-                </div>
-
-                <div class="flex items-center justify-between text-xs text-slate-400">
-                  <span class="truncate mr-2">Posted by <strong class="text-slate-600">${escapeHtml(item.author)}</strong></span>
-                  ${safeLink ? `<a href="${escapeHtml(safeLink)}" target="_blank" rel="nofollow sponsored noopener noreferrer" class="text-indigo-600 hover:underline font-medium inline-flex items-center gap-1 shrink-0">Open App <i data-lucide="external-link" class="w-3 h-3"></i></a>` : ""}
-                </div>
-              </div>
-            </article>
-          `;
-        }).join("");
-      }
-
-      refreshIcons();
-    }
-
-    function copyCodeById(id) {
-      const item = codes.find(c => Number(c.id) === Number(id));
-      if (!item) return;
-      const text = item.code;
-
+    function copyText(text, successMsg) {
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text)
-          .then(() => showToast(`Copied "${text}" to clipboard!`))
-          .catch(() => fallbackCopy(text));
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg || 'Copied to clipboard!');
+        }).catch(() => fallbackCopy(text, successMsg));
       } else {
-        fallbackCopy(text);
+        fallbackCopy(text, successMsg);
       }
     }
 
-    function fallbackCopy(text) {
-      const ta = document.createElement("textarea");
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
       ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
       document.body.appendChild(ta);
-      ta.focus();
       ta.select();
       try {
-        document.execCommand("copy");
-        showToast(`Copied "${text}" to clipboard!`);
-      } catch {
-        showToast("Please copy the code manually.");
+        document.execCommand('copy');
+        showToast(successMsg || 'Copied to clipboard!');
+      } catch (e) {
+        showToast('Press Ctrl+C to copy: ' + text);
       }
       document.body.removeChild(ta);
     }
 
-    async function toggleUpvote(id) {
-      if (!db) return;
-      const numId = Number(id);
-      const item = codes.find(c => Number(c.id) === numId);
-      if (!item) return;
+    function getFilteredOffers() {
+      const q = state.search.trim().toLowerCase();
+      let list = state.offers.filter(o => {
+        if (state.category !== 'All' && o.category !== state.category) return false;
+        if (state.verifiedOnly && getSuccessRate(o) < 90) return false;
+        if (q) {
+          const hay = [o.app, o.category, o.code, o.benefit, o.minReq, o.author].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
 
-      const alreadyUpvoted = upvotedIds.includes(numId);
-      const delta = alreadyUpvoted ? -1 : 1;
+      list.sort((a, b) => {
+        if (state.sort === 'rate') return getSuccessRate(b) - getSuccessRate(a) || b.verifiedYes - a.verifiedYes;
+        if (state.sort === 'votes') return (b.verifiedYes + b.verifiedNo) - (a.verifiedYes + a.verifiedNo);
+        if (state.sort === 'value') return (b.valueInr || 0) - (a.valueInr || 0);
+        return String(b.lastVerified).localeCompare(String(a.lastVerified));
+      });
+      return list;
+    }
 
-      item.upvotes = Math.max(0, (item.upvotes || 0) + delta);
-      if (alreadyUpvoted) {
-        upvotedIds = upvotedIds.filter(x => x !== numId);
+    // Renderers
+    function renderStats() {
+      const total = state.offers.length;
+      const totalVotes = state.offers.reduce((acc, o) => acc + (o.verifiedYes || 0) + (o.verifiedNo || 0), 0);
+      const avgRate = total ? Math.round(state.offers.reduce((acc, o) => acc + getSuccessRate(o), 0) / total) : 0;
+
+      document.getElementById('stat-total-offers').textContent = total;
+      document.getElementById('stat-avg-rate').textContent = avgRate + '%';
+      document.getElementById('stat-total-votes').textContent = totalVotes.toLocaleString('en-IN');
+      document.getElementById('saved-count-badge').textContent = state.saved.length;
+    }
+
+    function renderCategories() {
+      const wrap = document.getElementById('category-pills');
+      wrap.innerHTML = CATEGORIES.map(cat => {
+        const active = state.category === cat;
+        const count = cat === 'All' ? state.offers.length : state.offers.filter(o => o.category === cat).length;
+        return `
+          <button type="button" data-cat="${escapeHtml(cat)}" role="tab" aria-selected="${active}"
+            class="cat-pill shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold border transition ${
+              active
+                ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                : 'bg-white text-slate-600 border-slate-200 hover:border-emerald-400 hover:text-emerald-700'
+            }">
+            ${escapeHtml(cat)} <span class="ml-1 opacity-70 text-[11px]">${count}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderOffers() {
+      const list = getFilteredOffers();
+      const grid = document.getElementById('offers-grid');
+      const empty = document.getElementById('empty-state');
+      document.getElementById('results-count').textContent = `Showing ${list.length} of ${state.offers.length} offers`;
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      grid.innerHTML = list.map(o => {
+        const rate = getSuccessRate(o);
+        const rateClass = rate >= 90
+          ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+          : rate >= 75
+            ? 'bg-amber-50 text-amber-700 border-amber-200'
+            : 'bg-rose-50 text-rose-700 border-rose-200';
+        const userVote = state.votes[o.id];
+        const isSaved = state.saved.includes(o.id);
+        const isCompared = state.compare.includes(o.id);
+
+        return `
+          <article class="animate-card bg-white rounded-2xl border border-slate-200/90 hover:border-emerald-300 hover:shadow-md transition flex flex-col justify-between p-5">
+            <div>
+              <!-- Header -->
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${escapeHtml(o.color || 'from-emerald-500 to-teal-600')} text-white font-extrabold text-sm flex items-center justify-center shrink-0 shadow-xs">
+                    ${escapeHtml(getInitials(o.app))}
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="font-bold text-slate-900 text-base truncate">${escapeHtml(o.app)}</h3>
+                    <div class="flex items-center gap-2 mt-0.5">
+                      <span class="text-[11px] font-medium text-slate-500">${escapeHtml(o.category)}</span>
+                      <span class="text-slate-300">&bull;</span>
+                      <span class="text-[11px] text-slate-400">Checked ${escapeHtml(o.lastVerified)}</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold border ${rateClass}" title="Community verification score">
+                  <i data-lucide="shield-check" class="w-3 h-3"></i>
+                  ${rate}%
+                </span>
+              </div>
+
+              <!-- Benefit -->
+              <p class="mt-4 text-sm font-semibold text-slate-800 leading-snug">${escapeHtml(o.benefit)}</p>
+              <div class="mt-2 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                <span class="inline-flex items-center gap-1 bg-slate-100 px-2 py-0.5 rounded-md font-medium text-slate-700">
+                  <i data-lucide="gift" class="w-3 h-3 text-emerald-600"></i>
+                  Referrer: ${escapeHtml(o.referrerBonus || 'Bonus')}
+                </span>
+                <span class="truncate max-w-full" title="${escapeHtml(o.minReq)}">${escapeHtml(o.minReq)}</span>
+              </div>
+
+              <!-- Code Box -->
+              <div class="mt-4 flex items-center justify-between gap-2 bg-slate-50 border border-dashed border-slate-300 rounded-xl p-2 pl-3.5">
+                <code class="code-font font-bold text-sm text-slate-900 tracking-wide truncate">${escapeHtml(o.code)}</code>
+                <button type="button" data-action="copy" data-id="${escapeHtml(o.id)}" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white transition">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Footer Actions -->
+            <div class="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-action="vote-yes" data-id="${escapeHtml(o.id)}" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-semibold border transition ${
+                  userVote === 'yes' ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-slate-600 border-slate-200 hover:border-emerald-400'
+                }" title="Mark as working">
+                  <i data-lucide="thumbs-up" class="w-3.5 h-3.5"></i>
+                  <span>${o.verifiedYes}</span>
+                </button>
+                <button type="button" data-action="vote-no" data-id="${escapeHtml(o.id)}" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-semibold border transition ${
+                  userVote === 'no' ? 'bg-rose-600 text-white border-rose-600' : 'bg-white text-slate-500 border-slate-200 hover:border-rose-300'
+                }" title="Report expired">
+                  <i data-lucide="thumbs-down" class="w-3.5 h-3.5"></i>
+                  <span>${o.verifiedNo}</span>
+                </button>
+              </div>
+
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-action="compare" data-id="${escapeHtml(o.id)}" class="p-1.5 rounded-lg border text-xs transition ${
+                  isCompared ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-500 border-slate-200 hover:text-indigo-600'
+                }" title="Compare offer">
+                  <i data-lucide="scale" class="w-3.5 h-3.5"></i>
+                </button>
+                <button type="button" data-action="save" data-id="${escapeHtml(o.id)}" class="p-1.5 rounded-lg border text-xs transition ${
+                  isSaved ? 'bg-amber-500 text-white border-amber-500' : 'bg-white text-slate-500 border-slate-200 hover:text-amber-600'
+                }" title="${isSaved ? 'Remove from saved' : 'Save for later'}">
+                  <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+                </button>
+                <button type="button" data-action="guide" data-id="${escapeHtml(o.id)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
+                  <span>Guide</span>
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function renderSummaryTable() {
+      const top = [...state.offers].sort((a, b) => getSuccessRate(b) - getSuccessRate(a)).slice(0, 6);
+      const tbody = document.getElementById('summary-table-body');
+      tbody.innerHTML = top.map(o => `
+        <tr class="hover:bg-slate-50/80 transition">
+          <td class="py-3 px-4 font-bold text-slate-900">${escapeHtml(o.app)}</td>
+          <td class="py-3 px-4 text-slate-600">${escapeHtml(o.category)}</td>
+          <td class="py-3 px-4 font-medium text-emerald-700">${escapeHtml(o.benefit)}</td>
+          <td class="py-3 px-4 text-slate-600 text-xs">${escapeHtml(o.minReq)}</td>
+          <td class="py-3 px-4">
+            <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700">${getSuccessRate(o)}%</span>
+          </td>
+          <td class="py-3 px-4 text-right">
+            <button type="button" data-action="copy" data-id="${escapeHtml(o.id)}" class="code-font text-xs font-bold px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-emerald-600 hover:text-white text-slate-800 transition">
+              ${escapeHtml(o.code)}
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function renderCalculator() {
+      const chipsWrap = document.getElementById('calc-app-chips');
+      chipsWrap.innerHTML = state.offers.map(o => {
+        const selected = state.calcSelected.includes(o.id);
+        return `
+          <button type="button" data-calc-id="${escapeHtml(o.id)}" class="calc-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+            selected
+              ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
+              : 'bg-white text-slate-700 border-slate-200 hover:border-emerald-400'
+          }">
+            <span>${escapeHtml(o.app)}</span>
+            <span class="opacity-80">(${formatMoney(o.valueInr)})</span>
+          </button>
+        `;
+      }).join('');
+
+      const selectedOffers = state.offers.filter(o => state.calcSelected.includes(o.id));
+      const signupTotal = selectedOffers.reduce((sum, o) => sum + (Number(o.valueInr) || 0), 0);
+      const referTotal = selectedOffers.reduce((sum, o) => sum + (Number(o.referrerValueInr || Math.round((o.valueInr || 0) * 0.6)) * state.calcFriends), 0);
+      const grandTotal = signupTotal + referTotal;
+
+      document.getElementById('calc-friends-label').textContent = `${state.calcFriends} ${state.calcFriends === 1 ? 'friend' : 'friends'}`;
+      document.getElementById('calc-selected-count').textContent = `${selectedOffers.length} ${selectedOffers.length === 1 ? 'app' : 'apps'} selected`;
+      document.getElementById('calc-total-value').textContent = formatMoney(grandTotal);
+      document.getElementById('calc-signup-val').textContent = formatMoney(signupTotal);
+      document.getElementById('calc-refer-val').textContent = formatMoney(referTotal);
+
+      const signupPct = grandTotal > 0 ? Math.round((signupTotal / grandTotal) * 100) : 0;
+      const referPct = grandTotal > 0 ? Math.round((referTotal / grandTotal) * 100) : 0;
+      document.getElementById('calc-signup-bar').style.width = signupPct + '%';
+      document.getElementById('calc-refer-bar').style.width = referPct + '%';
+
+      document.getElementById('curr-inr').className = state.currency === 'INR'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm'
+        : 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900';
+      document.getElementById('curr-usd').className = state.currency === 'USD'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-slate-900 shadow-sm'
+        : 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900';
+    }
+
+    function renderCompareTray() {
+      const tray = document.getElementById('compare-tray');
+      if (state.compare.length === 0) {
+        tray.classList.add('hidden');
+        return;
+      }
+      tray.classList.remove('hidden');
+      const items = state.offers.filter(o => state.compare.includes(o.id));
+      document.getElementById('compare-tray-count').textContent = items.length;
+      document.getElementById('compare-tray-names').textContent = items.map(i => i.app).join(' vs. ');
+    }
+
+    function renderFaq() {
+      const wrap = document.getElementById('faq-list');
+      wrap.innerHTML = FAQS.map((item, idx) => `
+        <details class="group bg-white rounded-2xl border border-slate-200 px-5 py-4 open:ring-1 open:ring-emerald-200" ${idx === 0 ? 'open' : ''}>
+          <summary class="flex items-center justify-between gap-3 cursor-pointer list-none font-bold text-slate-900 text-sm sm:text-base">
+            <span>${escapeHtml(item.q)}</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 group-open:rotate-180 transition shrink-0"></i>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">${escapeHtml(item.a)}</p>
+        </details>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function openGuideModal(id) {
+      const o = state.offers.find(item => item.id === id);
+      if (!o) return;
+      const icon = document.getElementById('guide-icon');
+      icon.className = `w-10 h-10 rounded-xl bg-gradient-to-br ${o.color || 'from-emerald-500 to-teal-600'} flex items-center justify-center text-white font-bold text-sm`;
+      icon.textContent = getInitials(o.app);
+      document.getElementById('guide-title').textContent = `${o.app} Referral Code`;
+      document.getElementById('guide-category').textContent = `${o.category} • Verified ${o.lastVerified} • Submitted by ${o.author}`;
+
+      const stepsHtml = (o.steps && o.steps.length ? o.steps : [
+        'Download the official app and start new user registration.',
+        `Enter referral code ${o.code} before finishing signup.`,
+        `Complete the qualifying requirement: ${o.minReq || 'first eligible transaction'}.`
+      ]).map((s, i) => `
+        <li class="flex gap-3 text-sm text-slate-700">
+          <span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${escapeHtml(s)}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('guide-body').innerHTML = `
+        <div class="grid grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200/80">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">You Get</div>
+            <div class="text-sm font-bold text-slate-900 mt-1">${escapeHtml(o.benefit)}</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-indigo-50 border border-indigo-200/80">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Referrer Gets</div>
+            <div class="text-sm font-bold text-slate-900 mt-1">${escapeHtml(o.referrerBonus || 'Referral reward')}</div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 bg-slate-900 text-white rounded-2xl p-3.5">
+          <div>
+            <div class="text-[11px] text-slate-400">Verified Referral Code (${getSuccessRate(o)}% working)</div>
+            <div class="code-font font-extrabold text-lg tracking-wider text-emerald-400">${escapeHtml(o.code)}</div>
+          </div>
+          <button type="button" data-action="copy" data-id="${escapeHtml(o.id)}" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition">
+            Copy Code
+          </button>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Step-by-Step How to Apply</h4>
+          <ol class="space-y-2.5">${stepsHtml}</ol>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900">
+          <strong>Eligibility &amp; Minimum Requirement:</strong> ${escapeHtml(o.minReq || 'Valid for new users only. Verify terms inside the app.')}
+        </div>
+      `;
+
+      document.getElementById('modal-guide').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function openCompareModal() {
+      const items = state.offers.filter(o => state.compare.includes(o.id));
+      if (items.length === 0) return;
+      const body = document.getElementById('compare-body');
+      body.innerHTML = `
+        <table class="w-full text-left border-collapse min-w-[520px]">
+          <thead>
+            <tr class="border-b border-slate-200">
+              <th class="py-3 px-3 text-xs font-bold uppercase text-slate-400 w-36">Attribute</th>
+              ${items.map(o => `<th class="py-3 px-3 font-extrabold text-slate-900 text-base">${escapeHtml(o.app)}</th>`).join('')}
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 text-sm">
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Category</td>
+              ${items.map(o => `<td class="py-3 px-3 text-slate-700">${escapeHtml(o.category)}</td>`).join('')}
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Welcome Bonus</td>
+              ${items.map(o => `<td class="py-3 px-3 font-semibold text-emerald-700">${escapeHtml(o.benefit)}</td>`).join('')}
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Est. Value</td>
+              ${items.map(o => `<td class="py-3 px-3 font-bold text-slate-900">${formatMoney(o.valueInr)}</td>`).join('')}
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Referrer Gets</td>
+              ${items.map(o => `<td class="py-3 px-3 text-slate-700">${escapeHtml(o.referrerBonus || '—')}</td>`).join('')}
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Requirement</td>
+              ${items.map(o => `<td class="py-3 px-3 text-xs text-slate-600">${escapeHtml(o.minReq)}</td>`).join('')}
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Success Rate</td>
+              ${items.map(o => `<td class="py-3 px-3"><span class="px-2 py-0.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700">${getSuccessRate(o)}% (${o.verifiedYes}✓)</span></td>`).join('')}
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-semibold text-slate-500">Action</td>
+              ${items.map(o => `<td class="py-3 px-3"><button type="button" data-action="copy" data-id="${escapeHtml(o.id)}" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white code-font">${escapeHtml(o.code)}</button></td>`).join('')}
+            </tr>
+          </tbody>
+        </table>
+      `;
+      document.getElementById('modal-compare').classList.remove('hidden');
+    }
+
+    function renderSavedDrawer() {
+      const body = document.getElementById('saved-list-body');
+      const items = state.offers.filter(o => state.saved.includes(o.id));
+      if (items.length === 0) {
+        body.innerHTML = `
+          <div class="text-center py-12 text-slate-500">
+            <i data-lucide="bookmark" class="w-8 h-8 mx-auto text-slate-300 mb-2"></i>
+            <p class="text-sm font-semibold text-slate-700">Your vault is empty</p>
+            <p class="text-xs mt-1">Click the bookmark icon on any referral card to save it here.</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      body.innerHTML = items.map(o => {
+        const isDone = state.redeemed.includes(o.id);
+        return `
+          <div class="p-4 rounded-2xl border ${isDone ? 'bg-slate-50 border-slate-200 opacity-75' : 'bg-white border-slate-200'} space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm ${isDone ? 'line-through' : ''}">${escapeHtml(o.app)}</h4>
+                <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(o.benefit)}</p>
+              </div>
+              <button type="button" data-action="save" data-id="${escapeHtml(o.id)}" class="text-xs text-slate-400 hover:text-rose-600" title="Remove">
+                <i data-lucide="trash-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <button type="button" data-action="copy" data-id="${escapeHtml(o.id)}" class="code-font text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-600 hover:text-white transition">
+                Copy ${escapeHtml(o.code)}
+              </button>
+              <button type="button" data-action="toggle-redeemed" data-id="${escapeHtml(o.id)}" class="text-xs font-semibold ${isDone ? 'text-emerald-700' : 'text-slate-500 hover:text-slate-900'}">
+                ${isDone ? '✓ Redeemed' : 'Mark Redeemed'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function renderSeoTab() {
+      const container = document.getElementById('seo-tab-content');
+      document.querySelectorAll('.seo-tab').forEach(btn => {
+        const active = btn.dataset.tab === state.seoTab;
+        btn.className = `seo-tab px-3.5 py-2 text-xs font-bold border-b-2 whitespace-nowrap ${
+          active ? 'border-indigo-600 text-indigo-700' : 'border-transparent text-slate-500 hover:text-slate-800'
+        }`;
+      });
+
+      if (state.seoTab === 'playbook') {
+        container.innerHTML = `
+          <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-indigo-950 text-xs sm:text-sm leading-relaxed">
+            <strong>Important SEO Reality:</strong> No HTML template alone can guarantee #1 Google rankings or AI Overview placement. This page already includes semantic HTML5, FAQPage/HowTo/WebSite JSON-LD, and comparison tables—pair it with the 5 high-impact steps below when deploying to <strong>myreferralcode.com</strong>.
+          </div>
+          <ol class="space-y-3 text-slate-700 text-xs sm:text-sm">
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">1. Create Dedicated Static / SSR App Pages (Critical):</strong> Google rarely ranks a single client-side page for hundreds of app names. Generate individual URLs like <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">/akshayakalpa-referral-code</code> or <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">/groww-referral-code</code> using Next.js, Astro, or static HTML generation so Googlebot sees full HTML immediately without waiting for Supabase JS.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">2. Answer-First Blocks for Google AI Overviews (GEO/AEO):</strong> Place a crisp 40–60 word direct answer at the top of each app page stating the exact code, bonus amount, minimum spend, and last-verified date, followed by a comparison table and numbered steps.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">3. Freshness &amp; Original Proof (E-E-A-T):</strong> Show real "Last Tested" dates, screenshots of the bonus applied, and transparent terms (e.g., wallet credit vs. bank cashback). AI Overviews strongly prefer pages with verified, non-spammy details.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">4. Google Search Console &amp; Indexing:</strong> Verify <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">myreferralcode.com</code> in Google Search Console, submit <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">sitemap.xml</code>, and validate structured data with Google's Rich Results Test.
+            </li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <strong class="text-slate-900">5. Connect Live Supabase Backend:</strong> Open this HTML file, paste your <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">SUPABASE_CONFIG.url</code> and <code class="code-font text-xs bg-white px-1.5 py-0.5 rounded border">anonKey</code>, or use the Export/Import JSON tab to manage your catalog statically for ultra-fast Core Web Vitals.
+            </li>
+          </ol>
+        `;
+      } else if (state.seoTab === 'schema') {
+        const schemaText = document.getElementById('seo-jsonld').textContent.trim();
+        container.innerHTML = `
+          <div class="flex items-center justify-between">
+            <p class="text-xs text-slate-600">Embedded JSON-LD (WebSite, Organization, HowTo, FAQPage) active on this page:</p>
+            <button id="btn-copy-schema" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white">Copy JSON-LD</button>
+          </div>
+          <pre class="code-font text-xs bg-slate-900 text-emerald-300 p-4 rounded-2xl overflow-x-auto max-h-80">${escapeHtml(schemaText)}</pre>
+        `;
+        document.getElementById('btn-copy-schema').addEventListener('click', () => copyText(schemaText, 'JSON-LD schema copied!'));
+      } else if (state.seoTab === 'crawl') {
+        const robots = `User-agent: *\nAllow: /\n\nSitemap: https://myreferralcode.com/sitemap.xml`;
+        const today = '2026-12-16';
+        const urls = state.offers.map(o => {
+          const slug = o.app.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+          return `  <url>\n    <loc>https://myreferralcode.com/${slug}-referral-code</loc>\n    <lastmod>${o.lastVerified || today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`;
+        }).join('\n');
+        const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>https://myreferralcode.com/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n${urls}\n</urlset>`;
+
+        container.innerHTML = `
+          <div class="space-y-4">
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="text-xs font-bold text-slate-800">robots.txt</span>
+                <button id="btn-copy-robots" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800">Copy robots.txt</button>
+              </div>
+              <pre class="code-font text-xs bg-slate-900 text-slate-200 p-3.5 rounded-xl overflow-x-auto">${escapeHtml(robots)}</pre>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="text-xs font-bold text-slate-800">sitemap.xml (Auto-generated from your current offers)</span>
+                <button id="btn-copy-sitemap" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white">Copy sitemap.xml</button>
+              </div>
+              <pre class="code-font text-xs bg-slate-900 text-emerald-300 p-3.5 rounded-xl overflow-x-auto max-h-60">${escapeHtml(sitemap)}</pre>
+            </div>
+          </div>
+        `;
+        document.getElementById('btn-copy-robots').addEventListener('click', () => copyText(robots, 'robots.txt copied!'));
+        document.getElementById('btn-copy-sitemap').addEventListener('click', () => copyText(sitemap, 'sitemap.xml copied!'));
       } else {
-        upvotedIds.push(numId);
+        const jsonExport = JSON.stringify(state.offers, null, 2);
+        container.innerHTML = `
+          <p class="text-xs text-slate-600">Export your current directory catalog as JSON or paste a JSON array of offers to bulk-import.</p>
+          <div class="flex gap-2">
+            <button id="btn-copy-json" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white">Copy Catalog JSON</button>
+            <button id="btn-reset-demo" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700">Reset to Starter Catalog</button>
+          </div>
+          <div>
+            <label for="json-import-box" class="block text-xs font-bold text-slate-700 mb-1">Import JSON Array</label>
+            <textarea id="json-import-box" rows="6" class="w-full code-font text-xs p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500" placeholder='[{"id":"custom-1","app":"MyApp","category":"Fintech & UPI","code":"MYCODE","benefit":"₹100 bonus","valueInr":100}]'></textarea>
+            <button id="btn-import-json" type="button" class="mt-2 px-4 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white">Import &amp; Replace Catalog</button>
+          </div>
+        `;
+        document.getElementById('btn-copy-json').addEventListener('click', () => copyText(jsonExport, 'Catalog JSON copied!'));
+        document.getElementById('btn-reset-demo').addEventListener('click', () => {
+          state.offers = [...STARTER_OFFERS];
+          state.votes = {};
+          persistState();
+          renderAll();
+          showToast('Starter catalog restored!');
+        });
+        document.getElementById('btn-import-json').addEventListener('click', () => {
+          const val = document.getElementById('json-import-box').value.trim();
+          try {
+            const arr = JSON.parse(val);
+            if (!Array.isArray(arr) || arr.length === 0) throw new Error('Empty');
+            state.offers = arr.map((item, i) => ({
+              id: item.id || 'imp-' + Date.now() + '-' + i,
+              app: item.app || 'Untitled App',
+              category: CATEGORIES.includes(item.category) ? item.category : 'Fintech & UPI',
+              code: item.code || 'CODE',
+              benefit: item.benefit || 'Welcome signup bonus',
+              valueInr: Number(item.valueInr) || 100,
+              referrerBonus: item.referrerBonus || 'Referral reward',
+              referrerValueInr: Number(item.referrerValueInr) || 100,
+              minReq: item.minReq || 'New users only',
+              link: item.link || '',
+              author: item.author || 'Admin',
+              verifiedYes: Number(item.verifiedYes) || 1,
+              verifiedNo: Number(item.verifiedNo) || 0,
+              copies: Number(item.copies) || 0,
+              lastVerified: item.lastVerified || '2026-12-16',
+              color: item.color || 'from-emerald-500 to-teal-600',
+              steps: Array.isArray(item.steps) ? item.steps : []
+            }));
+            persistState();
+            renderAll();
+            showToast(`Imported ${state.offers.length} referral offers!`);
+          } catch (e) {
+            showToast('Invalid JSON format. Provide a valid array of offers.');
+          }
+        });
       }
-      try {
-        localStorage.setItem("refhub_upvoted", JSON.stringify(upvotedIds));
-      } catch {}
-      renderCodes();
+    }
 
-      const { error } = await db.rpc("adjust_upvote", { row_id: numId, delta });
-      if (error) {
-        showToast("Could not save upvote.");
+    function renderAll() {
+      renderStats();
+      renderCategories();
+      renderOffers();
+      renderSummaryTable();
+      renderCalculator();
+      renderCompareTray();
+    }
+
+    // Event Handling (Delegated & Clean)
+    function handleCardAction(action, id) {
+      const offer = state.offers.find(o => o.id === id);
+      if (!offer) return;
+
+      if (action === 'copy') {
+        offer.copies = (offer.copies || 0) + 1;
+        persistState();
+        copyText(offer.code, `Copied ${offer.code} for ${offer.app}!`);
+      } else if (action === 'vote-yes') {
+        const prev = state.votes[id];
+        if (prev === 'yes') {
+          offer.verifiedYes = Math.max(0, offer.verifiedYes - 1);
+          delete state.votes[id];
+        } else {
+          if (prev === 'no') offer.verifiedNo = Math.max(0, offer.verifiedNo - 1);
+          offer.verifiedYes += 1;
+          state.votes[id] = 'yes';
+          showToast(`Thanks! Marked ${offer.app} as working.`);
+        }
+        persistState();
+        renderAll();
+      } else if (action === 'vote-no') {
+        const prev = state.votes[id];
+        if (prev === 'no') {
+          offer.verifiedNo = Math.max(0, offer.verifiedNo - 1);
+          delete state.votes[id];
+        } else {
+          if (prev === 'yes') offer.verifiedYes = Math.max(0, offer.verifiedYes - 1);
+          offer.verifiedNo += 1;
+          state.votes[id] = 'no';
+          showToast(`Feedback recorded for ${offer.app}.`);
+        }
+        persistState();
+        renderAll();
+      } else if (action === 'save') {
+        if (state.saved.includes(id)) {
+          state.saved = state.saved.filter(x => x !== id);
+          showToast(`Removed ${offer.app} from Saved Vault.`);
+        } else {
+          state.saved.push(id);
+          showToast(`Saved ${offer.app} to your Vault!`);
+        }
+        persistState();
+        renderStats();
+        renderOffers();
+        if (!document.getElementById('drawer-saved').classList.contains('hidden')) {
+          renderSavedDrawer();
+        }
+      } else if (action === 'toggle-redeemed') {
+        if (state.redeemed.includes(id)) {
+          state.redeemed = state.redeemed.filter(x => x !== id);
+        } else {
+          state.redeemed.push(id);
+          showToast(`Marked ${offer.app} as redeemed!`);
+        }
+        persistState();
+        renderSavedDrawer();
+      } else if (action === 'compare') {
+        if (state.compare.includes(id)) {
+          state.compare = state.compare.filter(x => x !== id);
+        } else {
+          if (state.compare.length >= 3) {
+            showToast('You can compare up to 3 offers at a time.');
+            return;
+          }
+          state.compare.push(id);
+        }
+        renderOffers();
+        renderCompareTray();
+      } else if (action === 'guide') {
+        openGuideModal(id);
       }
     }
 
-    function openModal() {
-      const modal = document.getElementById("postModal");
-      modal.classList.remove("hidden");
-      modal.classList.add("flex");
+    function initEvents() {
+      // Global click delegation for cards, modals, and close buttons
+      document.addEventListener('click', (e) => {
+        const closeBtn = e.target.closest('[data-close]');
+        if (closeBtn) {
+          document.getElementById(closeBtn.dataset.close).classList.add('hidden');
+          return;
+        }
+
+        const actionBtn = e.target.closest('[data-action]');
+        if (actionBtn) {
+          handleCardAction(actionBtn.dataset.action, actionBtn.dataset.id);
+          return;
+        }
+
+        const catBtn = e.target.closest('.cat-pill');
+        if (catBtn) {
+          state.category = catBtn.dataset.cat;
+          renderCategories();
+          renderOffers();
+          return;
+        }
+
+        const quickBtn = e.target.closest('.quick-search');
+        if (quickBtn) {
+          state.search = quickBtn.dataset.query;
+          const inp = document.getElementById('search-input');
+          inp.value = state.search;
+          document.getElementById('btn-clear-search').classList.remove('hidden');
+          renderOffers();
+          document.getElementById('directory').scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+
+        const calcChip = e.target.closest('.calc-chip');
+        if (calcChip) {
+          const cid = calcChip.dataset.calcId;
+          if (state.calcSelected.includes(cid)) {
+            state.calcSelected = state.calcSelected.filter(x => x !== cid);
+          } else {
+            state.calcSelected.push(cid);
+          }
+          renderCalculator();
+          return;
+        }
+
+        const seoTab = e.target.closest('.seo-tab');
+        if (seoTab) {
+          state.seoTab = seoTab.dataset.tab;
+          renderSeoTab();
+          return;
+        }
+
+        if (e.target.closest('.mobile-nav-link')) {
+          document.getElementById('mobile-menu').classList.add('hidden');
+        }
+      });
+
+      // Search & Filter controls
+      const searchInput = document.getElementById('search-input');
+      const clearSearchBtn = document.getElementById('btn-clear-search');
+      searchInput.addEventListener('input', (e) => {
+        state.search = e.target.value;
+        clearSearchBtn.classList.toggle('hidden', !state.search);
+        renderOffers();
+      });
+      clearSearchBtn.addEventListener('click', () => {
+        state.search = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderOffers();
+      });
+
+      document.getElementById('toggle-verified-only').addEventListener('change', (e) => {
+        state.verifiedOnly = e.target.checked;
+        renderOffers();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderOffers();
+      });
+
+      document.getElementById('btn-reset-filters').addEventListener('click', () => {
+        state.category = 'All';
+        state.search = '';
+        state.verifiedOnly = false;
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        document.getElementById('toggle-verified-only').checked = false;
+        renderCategories();
+        renderOffers();
+      });
+
+      document.getElementById('btn-dismiss-banner').addEventListener('click', () => {
+        document.getElementById('starter-banner').classList.add('hidden');
+      });
+
+      // Navigation & Modal triggers
+      document.getElementById('btn-mobile-menu').addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.toggle('hidden');
+      });
+
+      const openPost = () => document.getElementById('modal-post').classList.remove('hidden');
+      document.getElementById('btn-open-post').addEventListener('click', openPost);
+      document.getElementById('btn-empty-post').addEventListener('click', openPost);
+
+      const openSeo = () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+        renderSeoTab();
+        document.getElementById('modal-seo').classList.remove('hidden');
+      };
+      document.getElementById('btn-seo-toolkit').addEventListener('click', openSeo);
+      document.getElementById('btn-seo-toolkit-mobile').addEventListener('click', openSeo);
+      document.getElementById('btn-footer-seo').addEventListener('click', openSeo);
+
+      document.getElementById('btn-saved-drawer').addEventListener('click', () => {
+        renderSavedDrawer();
+        document.getElementById('drawer-saved').classList.remove('hidden');
+      });
+
+      document.getElementById('btn-clear-compare').addEventListener('click', () => {
+        state.compare = [];
+        renderOffers();
+        renderCompareTray();
+      });
+      document.getElementById('btn-open-compare').addEventListener('click', openCompareModal);
+
+      // Calculator controls
+      document.getElementById('calc-friends-slider').addEventListener('input', (e) => {
+        state.calcFriends = Number(e.target.value) || 0;
+        renderCalculator();
+      });
+      document.getElementById('btn-calc-select-all').addEventListener('click', () => {
+        if (state.calcSelected.length === state.offers.length) {
+          state.calcSelected = [];
+        } else {
+          state.calcSelected = state.offers.map(o => o.id);
+        }
+        renderCalculator();
+      });
+      document.getElementById('curr-inr').addEventListener('click', () => {
+        state.currency = 'INR';
+        renderCalculator();
+      });
+      document.getElementById('curr-usd').addEventListener('click', () => {
+        state.currency = 'USD';
+        renderCalculator();
+      });
+
+      // Post Form Submission
+      document.getElementById('post-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const app = document.getElementById('f-app').value.trim();
+        const category = document.getElementById('f-category').value;
+        const code = document.getElementById('f-code').value.trim().toUpperCase();
+        const valueInr = Number(document.getElementById('f-value').value) || 100;
+        const benefit = document.getElementById('f-benefit').value.trim();
+        const referrerBonus = document.getElementById('f-referrer').value.trim() || `₹${Math.round(valueInr * 0.6)} per invite`;
+        const minReq = document.getElementById('f-min').value.trim() || 'Valid for new users during signup';
+        const link = document.getElementById('f-link').value.trim();
+        const author = document.getElementById('f-author').value.trim();
+        const stepsRaw = document.getElementById('f-steps').value.trim();
+
+        const palettes = [
+          'from-emerald-500 to-teal-600',
+          'from-indigo-500 to-blue-600',
+          'from-violet-500 to-purple-600',
+          'from-amber-500 to-orange-600',
+          'from-rose-500 to-pink-600'
+        ];
+
+        const newOffer = {
+          id: 'mrc-' + Date.now(),
+          app,
+          category,
+          code,
+          benefit,
+          valueInr,
+          referrerBonus,
+          referrerValueInr: Math.round(valueInr * 0.6),
+          minReq,
+          link,
+          author,
+          verifiedYes: 1,
+          verifiedNo: 0,
+          copies: 0,
+          lastVerified: '2026-12-16',
+          color: palettes[state.offers.length % palettes.length],
+          steps: stepsRaw ? [stepsRaw] : [
+            `Download ${app} and start creating a new account.`,
+            `Enter referral code ${code} during registration.`,
+            `Complete the requirement (${minReq}) to unlock your bonus.`
+          ]
+        };
+
+        state.offers.unshift(newOffer);
+        state.category = 'All';
+        persistState();
+        renderAll();
+        e.target.reset();
+        document.getElementById('modal-post').classList.add('hidden');
+        showToast(`Published ${app} (${code}) to MyReferralCode!`);
+      });
+
+      // Escape key closes open modals/drawers
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          ['modal-guide', 'modal-post', 'modal-compare', 'modal-seo', 'drawer-saved'].forEach(id => {
+            document.getElementById(id).classList.add('hidden');
+          });
+        }
+      });
     }
 
-    function closeModal() {
-      const modal = document.getElementById("postModal");
-      modal.classList.add("hidden");
-      modal.classList.remove("flex");
-    }
-
-    function handleBackdropClick(e) {
-      if (e.target.id === "postModal") closeModal();
-    }
-
-    document.addEventListener("keydown", e => {
-      if (e.key === "Escape") closeModal();
-    });
-
-    async function handleFormSubmit(e) {
-      e.preventDefault();
-      if (!db) {
-        showToast("Please add your Supabase keys first.");
-        return;
-      }
-
-      const app = document.getElementById("appName").value.trim();
-      const category = document.getElementById("appCategory").value;
-      const code = document.getElementById("refCode").value.trim().toUpperCase();
-      const reward = document.getElementById("rewardText").value.trim();
-      const link = getSafeUrl(document.getElementById("refLink").value.trim()) || null;
-      const author = document.getElementById("authorName").value.trim();
-
-      if (!app || !code || !reward || !author) {
-        showToast("Please fill in all required fields.");
-        return;
-      }
-
-      const btn = document.getElementById("submitBtn");
-      btn.disabled = true;
-      btn.textContent = "Publishing...";
-
-      const { data, error } = await db
-        .from("referrals")
-        .insert([{ app, category, code, reward, link, author, upvotes: 1 }])
-        .select()
-        .single();
-
-      btn.disabled = false;
-      btn.textContent = "Publish Referral Code";
-
-      if (error) {
-        showToast("Failed to publish: " + error.message);
-        return;
-      }
-
-      codes.unshift(data);
-      document.getElementById("referralForm").reset();
-      closeModal();
-      renderCodes();
-      showToast("Your referral code is live for everyone!");
-    }
-
-    function showToast(msg) {
-      const toast = document.getElementById("toast");
-      document.getElementById("toastMessage").textContent = msg;
-      toast.classList.remove("hidden");
-      toast.classList.add("flex");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.add("hidden");
-        toast.classList.remove("flex");
-      }, 2500);
-    }
-
-    function escapeHtml(str) {
-      return String(str ?? "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#039;");
-    }
-
-    // Init
-    renderCategories();
-    refreshIcons();
-    fetchCodes();
+    // Boot
+    loadState();
+    initEvents();
+    renderAll();
+    renderFaq();
+    lucide.createIcons();
   </script>
 </body>
 </html>
+```
