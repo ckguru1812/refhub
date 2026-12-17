@@ -259,6 +259,30 @@
         'Register with a new Indian mobile number and complete OTP verification.',
         'Check your myCash balance in the wallet and apply it on your next eligible travel booking.'
       ]
+    },
+    {
+      id: 'goibibo-india',
+      app: 'Goibibo',
+      category: 'Travel & Rides',
+      code: 'wp5xxrk4',
+      benefit: 'Active goCash wallet credits & first-booking travel offers on mobile app signup',
+      valueInr: 150,
+      referrerBonus: 'Active goCash referral reward (check in-app)',
+      referrerValueInr: 250,
+      minReq: 'Brand-new Goibibo mobile app user in India; apply code wp5xxrk4 or invite link during signup',
+      link: 'https://app.goibibo.com/mnXF/wp5xxrk4',
+      guideUrl: '/goibibo-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified Goibibo invite link on your phone so referral code wp5xxrk4 tracks automatically.',
+        'Install the official Goibibo mobile app and register with a new Indian mobile number via OTP.',
+        'Confirm referral code wp5xxrk4 (exact lowercase) during signup if prompted.',
+        'Check your goCash wallet balance and apply it on your next eligible flight, hotel, or bus booking.'
+      ]
     }
   ];
 
@@ -273,7 +297,8 @@
     { id: 'gpay-india', label: 'Google Pay / GPay (UPI)', signupInr: 100, referInr: 150 },
     { id: 'timezone-fun-app', label: 'Timezone Fun App (Gaming)', signupInr: 250, referInr: 250 },
     { id: 'times-prime-india', label: 'Times Prime (Subscriptions)', signupInr: 300, referInr: 300 },
-    { id: 'makemytrip-india', label: 'MakeMyTrip (Travel)', signupInr: 150, referInr: 200 }
+    { id: 'makemytrip-india', label: 'MakeMyTrip (Travel)', signupInr: 150, referInr: 200 },
+    { id: 'goibibo-india', label: 'Goibibo (Travel)', signupInr: 150, referInr: 250 }
   ];
 
   let state = {
