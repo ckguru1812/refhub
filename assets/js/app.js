@@ -1,0 +1,599 @@
+/* MyReferralCode — Interactive Directory, ?q= Search, Vault & Calculator */
+(function () {
+  'use strict';
+
+  const STORAGE_KEY = 'mrc_state_v3';
+  const CATEGORIES = [
+    'All',
+    'Investing',
+    'Fintech & UPI',
+    'AI & SaaS',
+    'Food & Delivery',
+    'Shopping',
+    'Travel & Rides',
+    'Subscriptions'
+  ];
+
+  // Live editorial verified listings (only real, verified codes — zero fake demo apps)
+  const VERIFIED_OFFERS = [
+    {
+      id: 'groww-india',
+      app: 'Groww',
+      category: 'Investing',
+      code: 'R58G55',
+      benefit: 'Active welcome reward & ₹0 Demat account opening fee',
+      valueInr: 300,
+      referrerBonus: 'Active referral reward (check in-app)',
+      referrerValueInr: 200,
+      minReq: 'Brand-new Groww user; complete paperless PAN & Aadhaar e-KYC',
+      link: 'https://groww.in/',
+      guideUrl: '/groww-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Open Groww using the invite link or enter code R58G55 during initial signup.',
+        'Register with a mobile number and email address not previously used on Groww.',
+        'Complete paperless PAN and Aadhaar e-KYC and link your primary bank account.',
+        'Check the Rewards section inside Groww after account activation to view your active signup bonus.'
+      ]
+    }
+  ];
+
+  // Category-level typical estimate presets for the Welcome Bonus Calculator
+  const CALC_PRESETS = [
+    { id: 'groww-india', label: 'Groww (Investing)', signupInr: 300, referInr: 200 },
+    { id: 'cat-upi', label: 'UPI & Payments App (Est.)', signupInr: 150, referInr: 100 },
+    { id: 'cat-ai', label: 'AI & SaaS Tool (Est.)', signupInr: 500, referInr: 300 },
+    { id: 'cat-food', label: 'Food & Delivery App (Est.)', signupInr: 150, referInr: 100 },
+    { id: 'cat-shop', label: 'Shopping & Cashback (Est.)', signupInr: 250, referInr: 150 }
+  ];
+
+  let state = {
+    offers: VERIFIED_OFFERS.slice(),
+    category: 'All',
+    search: '',
+    sort: 'featured',
+    votes: {},
+    saved: [],
+    redeemed: [],
+    calcSelected: ['groww-india', 'cat-upi', 'cat-ai'],
+    calcFriends: 3,
+    currency: 'INR'
+  };
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function todayIso() {
+    return new Date().toISOString().slice(0, 10);
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed.customOffers)) {
+        state.offers = [...VERIFIED_OFFERS, ...parsed.customOffers];
+      }
+      if (parsed.votes && typeof parsed.votes === 'object') state.votes = parsed.votes;
+      if (Array.isArray(parsed.saved)) state.saved = parsed.saved;
+      if (Array.isArray(parsed.redeemed)) state.redeemed = parsed.redeemed;
+    } catch (e) {
+      // Ignore storage restrictions
+    }
+  }
+
+  function persistState() {
+    try {
+      const customOffers = state.offers.filter(o => !VERIFIED_OFFERS.some(v => v.id === o.id));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        customOffers,
+        votes: state.votes,
+        saved: state.saved,
+        redeemed: state.redeemed
+      }));
+    } catch (e) {
+      // Ignore storage restrictions
+    }
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('is-visible'), 2500);
+  }
+
+  function copyText(text, successMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text)
+        .then(() => showToast(successMsg || 'Copied to clipboard!'))
+        .catch(() => fallbackCopy(text, successMsg));
+    } else {
+      fallbackCopy(text, successMsg);
+    }
+  }
+
+  function fallbackCopy(text, successMsg) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast(successMsg || 'Copied to clipboard!');
+    } catch (e) {
+      showToast('Copy code: ' + text);
+    }
+    document.body.removeChild(ta);
+  }
+
+  function formatMoney(inr) {
+    const val = Number(inr) || 0;
+    if (state.currency === 'USD') {
+      return '$' + Math.round(val / 84).toLocaleString('en-US');
+    }
+    return '₹' + Math.round(val).toLocaleString('en-IN');
+  }
+
+  function getInitials(name) {
+    return (name || 'MR').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  }
+
+  function getSuccessRate(o) {
+    const yes = (o.verifiedYes || 0) + (state.votes[o.id] === 'yes' ? 1 : 0);
+    const no = (o.verifiedNo || 0) + (state.votes[o.id] === 'no' ? 1 : 0);
+    const total = yes + no;
+    return total ? Math.round((yes / total) * 100) : 100;
+  }
+
+  function getFilteredOffers() {
+    const q = state.search.trim().toLowerCase();
+    const list = state.offers.filter(o => {
+      if (state.category !== 'All' && o.category !== state.category) return false;
+      if (q) {
+        const hay = [o.app, o.category, o.code, o.benefit, o.minReq].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    list.sort((a, b) => {
+      if (state.sort === 'value') return (b.valueInr || 0) - (a.valueInr || 0);
+      if (state.sort === 'newest') return String(b.lastVerified).localeCompare(String(a.lastVerified));
+      return (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || getSuccessRate(b) - getSuccessRate(a);
+    });
+    return list;
+  }
+
+  function renderCategories() {
+    const wrap = document.getElementById('category-pills');
+    if (!wrap) return;
+    wrap.innerHTML = CATEGORIES.map(cat => {
+      const active = state.category === cat;
+      const count = cat === 'All'
+        ? state.offers.length
+        : state.offers.filter(o => o.category === cat).length;
+      return `<button type="button" class="cat-pill ${active ? 'is-active' : ''}" data-cat="${escapeHtml(cat)}" role="tab" aria-selected="${active}">${escapeHtml(cat)} (${count})</button>`;
+    }).join('');
+  }
+
+  function renderOffers() {
+    const grid = document.getElementById('offers-grid');
+    const empty = document.getElementById('empty-state');
+    const countEl = document.getElementById('results-count');
+    if (!grid) return;
+
+    const list = getFilteredOffers();
+    if (countEl) {
+      countEl.textContent = list.length === 1
+        ? 'Showing 1 verified offer'
+        : `Showing ${list.length} verified offers`;
+    }
+
+    const savedBadge = document.getElementById('saved-count-badge');
+    if (savedBadge) savedBadge.textContent = String(state.saved.length);
+
+    if (list.length === 0) {
+      grid.innerHTML = '';
+      if (empty) empty.classList.remove('is-hidden');
+      return;
+    }
+    if (empty) empty.classList.add('is-hidden');
+
+    grid.innerHTML = list.map(o => {
+      const rate = getSuccessRate(o);
+      const userVote = state.votes[o.id];
+      const isSaved = state.saved.includes(o.id);
+      const yesCount = (o.verifiedYes || 0) + (userVote === 'yes' ? 1 : 0);
+      const noCount = (o.verifiedNo || 0) + (userVote === 'no' ? 1 : 0);
+      const guideAction = o.guideUrl
+        ? `<a href="${escapeHtml(o.guideUrl)}" class="btn btn-secondary btn-sm">Full Guide &rarr;</a>`
+        : `<button type="button" class="btn btn-secondary btn-sm" data-action="guide" data-id="${escapeHtml(o.id)}">Guide &rarr;</button>`;
+
+      return `
+        <article class="offer-card ${o.featured ? 'is-featured' : ''}">
+          <div>
+            <div class="offer-head">
+              <div class="offer-brand">
+                <div class="avatar">${escapeHtml(getInitials(o.app))}</div>
+                <div>
+                  <h3 class="offer-title">${o.guideUrl ? `<a href="${escapeHtml(o.guideUrl)}">${escapeHtml(o.app)}</a>` : escapeHtml(o.app)}</h3>
+                  <div class="offer-meta">${escapeHtml(o.category)} &bull; Verified ${escapeHtml(o.lastVerified)}</div>
+                </div>
+              </div>
+              <span class="status-pill">${rate}% Working</span>
+            </div>
+
+            <p class="offer-benefit">${escapeHtml(o.benefit)}</p>
+            <p class="offer-req"><strong>Eligibility:</strong> ${escapeHtml(o.minReq)}</p>
+
+            <div class="code-box">
+              <code class="code-value">${escapeHtml(o.code)}</code>
+              <button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy Code</button>
+            </div>
+          </div>
+
+          <div class="offer-footer">
+            <div class="vote-group">
+              <button type="button" class="icon-btn ${userVote === 'yes' ? 'is-yes' : ''}" data-action="vote-yes" data-id="${escapeHtml(o.id)}" aria-label="Mark ${escapeHtml(o.app)} code as working">
+                &#128077; ${yesCount}
+              </button>
+              <button type="button" class="icon-btn ${userVote === 'no' ? 'is-no' : ''}" data-action="vote-no" data-id="${escapeHtml(o.id)}" aria-label="Report ${escapeHtml(o.app)} code expired">
+                &#128078; ${noCount}
+              </button>
+            </div>
+            <div class="action-group">
+              <button type="button" class="icon-btn ${isSaved ? 'is-saved' : ''}" data-action="save" data-id="${escapeHtml(o.id)}" aria-label="${isSaved ? 'Remove from saved' : 'Save code'}">
+                ${isSaved ? 'Saved' : 'Save'}
+              </button>
+              ${guideAction}
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function renderCalculator() {
+    const chipsWrap = document.getElementById('calc-app-chips');
+    if (!chipsWrap) return;
+
+    chipsWrap.innerHTML = CALC_PRESETS.map(p => {
+      const sel = state.calcSelected.includes(p.id);
+      return `<button type="button" class="calc-chip ${sel ? 'is-selected' : ''}" data-calc-id="${escapeHtml(p.id)}">${escapeHtml(p.label)} (${formatMoney(p.signupInr)})</button>`;
+    }).join('');
+
+    const selected = CALC_PRESETS.filter(p => state.calcSelected.includes(p.id));
+    const signupTotal = selected.reduce((sum, p) => sum + p.signupInr, 0);
+    const referTotal = selected.reduce((sum, p) => sum + (p.referInr * state.calcFriends), 0);
+    const grandTotal = signupTotal + referTotal;
+
+    document.getElementById('calc-friends-label').textContent = `${state.calcFriends} ${state.calcFriends === 1 ? 'friend' : 'friends'}`;
+    document.getElementById('calc-selected-count').textContent = `${selected.length} ${selected.length === 1 ? 'category' : 'categories'} selected`;
+    document.getElementById('calc-total-value').textContent = formatMoney(grandTotal);
+    document.getElementById('calc-signup-val').textContent = formatMoney(signupTotal);
+    document.getElementById('calc-refer-val').textContent = formatMoney(referTotal);
+
+    const sPct = grandTotal > 0 ? Math.round((signupTotal / grandTotal) * 100) : 0;
+    const rPct = grandTotal > 0 ? Math.round((referTotal / grandTotal) * 100) : 0;
+    document.getElementById('calc-signup-bar').style.width = sPct + '%';
+    document.getElementById('calc-refer-bar').style.width = rPct + '%';
+
+    document.getElementById('curr-inr').classList.toggle('is-active', state.currency === 'INR');
+    document.getElementById('curr-usd').classList.toggle('is-active', state.currency === 'USD');
+  }
+
+  function renderSavedDrawer() {
+    const body = document.getElementById('saved-list-body');
+    if (!body) return;
+    const items = state.offers.filter(o => state.saved.includes(o.id));
+    if (items.length === 0) {
+      body.innerHTML = '<p style="color:var(--muted);font-size:0.9rem;text-align:center;padding:36px 12px;">Your Saved Vault is empty. Click <strong>Save</strong> on any referral card to keep it handy here.</p>';
+      return;
+    }
+    body.innerHTML = items.map(o => {
+      const done = state.redeemed.includes(o.id);
+      return `
+        <div class="card" style="padding:16px;border-radius:16px;">
+          <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
+            <div>
+              <strong style="${done ? 'text-decoration:line-through;color:var(--muted);' : ''}">${escapeHtml(o.app)}</strong>
+              <p style="margin:4px 0 0;font-size:0.8rem;color:var(--muted);">${escapeHtml(o.benefit)}</p>
+            </div>
+            <button type="button" class="icon-btn" data-action="save" data-id="${escapeHtml(o.id)}">Remove</button>
+          </div>
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy ${escapeHtml(o.code)}</button>
+            <button type="button" class="icon-btn" data-action="toggle-redeemed" data-id="${escapeHtml(o.id)}">${done ? '&#10003; Redeemed' : 'Mark Redeemed'}</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function openGuideModal(id) {
+    const o = state.offers.find(x => x.id === id);
+    const modal = document.getElementById('modal-guide');
+    if (!o || !modal) return;
+    document.getElementById('guide-title').textContent = `${o.app} Referral Code`;
+    document.getElementById('guide-body').innerHTML = `
+      <p style="margin-top:0;"><strong>Benefit:</strong> ${escapeHtml(o.benefit)}</p>
+      <p><strong>Eligibility:</strong> ${escapeHtml(o.minReq)}</p>
+      <div class="code-box" style="margin:16px 0;">
+        <code class="code-value">${escapeHtml(o.code)}</code>
+        <button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy Code</button>
+      </div>
+      <ol class="step-list">
+        ${(o.steps || []).map(s => `<li>${escapeHtml(s)}</li>`).join('')}
+      </ol>
+    `;
+    modal.classList.remove('is-hidden');
+  }
+
+  function handleAction(action, id) {
+    const offer = state.offers.find(o => o.id === id);
+    if (!offer) return;
+
+    if (action === 'copy') {
+      copyText(offer.code, `Copied ${offer.code} for ${offer.app}!`);
+    } else if (action === 'vote-yes') {
+      state.votes[id] = state.votes[id] === 'yes' ? undefined : 'yes';
+      if (!state.votes[id]) delete state.votes[id];
+      persistState();
+      renderOffers();
+      showToast(state.votes[id] ? `Marked ${offer.app} as working.` : 'Vote removed.');
+    } else if (action === 'vote-no') {
+      state.votes[id] = state.votes[id] === 'no' ? undefined : 'no';
+      if (!state.votes[id]) delete state.votes[id];
+      persistState();
+      renderOffers();
+      showToast(state.votes[id] ? `Feedback recorded for ${offer.app}.` : 'Vote removed.');
+    } else if (action === 'save') {
+      if (state.saved.includes(id)) {
+        state.saved = state.saved.filter(x => x !== id);
+        showToast(`Removed ${offer.app} from Saved Vault.`);
+      } else {
+        state.saved.push(id);
+        showToast(`Saved ${offer.app} to your Vault.`);
+      }
+      persistState();
+      renderOffers();
+      renderSavedDrawer();
+    } else if (action === 'toggle-redeemed') {
+      if (state.redeemed.includes(id)) {
+        state.redeemed = state.redeemed.filter(x => x !== id);
+      } else {
+        state.redeemed.push(id);
+        showToast(`Marked ${offer.app} as redeemed.`);
+      }
+      persistState();
+      renderSavedDrawer();
+    } else if (action === 'guide') {
+      openGuideModal(id);
+    }
+  }
+
+  function applyQueryFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
+    const searchInput = document.getElementById('search-input');
+    const clearBtn = document.getElementById('btn-clear-search');
+    if (q && searchInput) {
+      state.search = q.trim();
+      searchInput.value = state.search;
+      if (clearBtn) clearBtn.classList.remove('is-hidden');
+    }
+  }
+
+  function init() {
+    // Mobile menu works on all pages
+    const mobileBtn = document.getElementById('btn-mobile-menu');
+    const mobileNav = document.getElementById('mobile-menu');
+    if (mobileBtn && mobileNav) {
+      mobileBtn.addEventListener('click', () => {
+        const open = mobileNav.classList.toggle('is-open');
+        mobileBtn.setAttribute('aria-expanded', String(open));
+      });
+    }
+
+    // Standalone page copy buttons (e.g., groww-referral-code.html)
+    document.querySelectorAll('[data-copy-code]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const code = btn.getAttribute('data-copy-code');
+        copyText(code, `Copied referral code ${code}!`);
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 2000);
+      });
+    });
+
+    // Homepage directory initialization
+    if (!document.getElementById('offers-grid')) return;
+
+    loadState();
+    applyQueryFromUrl();
+    renderCategories();
+    renderOffers();
+    renderCalculator();
+
+    document.addEventListener('click', (e) => {
+      const closeBtn = e.target.closest('[data-close]');
+      if (closeBtn) {
+        const target = document.getElementById(closeBtn.getAttribute('data-close'));
+        if (target) target.classList.add('is-hidden');
+        return;
+      }
+
+      const act = e.target.closest('[data-action]');
+      if (act) {
+        handleAction(act.getAttribute('data-action'), act.getAttribute('data-id'));
+        return;
+      }
+
+      const catBtn = e.target.closest('.cat-pill');
+      if (catBtn) {
+        state.category = catBtn.getAttribute('data-cat');
+        renderCategories();
+        renderOffers();
+        return;
+      }
+
+      const qTag = e.target.closest('.quick-tag');
+      if (qTag) {
+        const q = qTag.getAttribute('data-query') || '';
+        state.search = q;
+        const inp = document.getElementById('search-input');
+        if (inp) inp.value = q;
+        const clr = document.getElementById('btn-clear-search');
+        if (clr) clr.classList.toggle('is-hidden', !q);
+        renderOffers();
+        const dir = document.getElementById('directory');
+        if (dir) dir.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+
+      const calcChip = e.target.closest('.calc-chip');
+      if (calcChip) {
+        const cid = calcChip.getAttribute('data-calc-id');
+        if (state.calcSelected.includes(cid)) {
+          state.calcSelected = state.calcSelected.filter(x => x !== cid);
+        } else {
+          state.calcSelected.push(cid);
+        }
+        renderCalculator();
+      }
+    });
+
+    const searchInput = document.getElementById('search-input');
+    const clearBtn = document.getElementById('btn-clear-search');
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        state.search = e.target.value;
+        if (clearBtn) clearBtn.classList.toggle('is-hidden', !state.search);
+        renderOffers();
+      });
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        state.search = '';
+        if (searchInput) searchInput.value = '';
+        clearBtn.classList.add('is-hidden');
+        renderOffers();
+      });
+    }
+
+    const sortSel = document.getElementById('sort-select');
+    if (sortSel) {
+      sortSel.addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderOffers();
+      });
+    }
+
+    const resetBtn = document.getElementById('btn-reset-filters');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        state.category = 'All';
+        state.search = '';
+        if (searchInput) searchInput.value = '';
+        if (clearBtn) clearBtn.classList.add('is-hidden');
+        renderCategories();
+        renderOffers();
+      });
+    }
+
+    const openPost = () => document.getElementById('modal-post')?.classList.remove('is-hidden');
+    document.getElementById('btn-open-post')?.addEventListener('click', openPost);
+    document.getElementById('btn-empty-post')?.addEventListener('click', openPost);
+
+    document.getElementById('btn-saved-drawer')?.addEventListener('click', () => {
+      renderSavedDrawer();
+      document.getElementById('drawer-saved')?.classList.remove('is-hidden');
+    });
+
+    document.getElementById('calc-friends-slider')?.addEventListener('input', (e) => {
+      state.calcFriends = Number(e.target.value) || 0;
+      renderCalculator();
+    });
+    document.getElementById('curr-inr')?.addEventListener('click', () => {
+      state.currency = 'INR';
+      renderCalculator();
+    });
+    document.getElementById('curr-usd')?.addEventListener('click', () => {
+      state.currency = 'USD';
+      renderCalculator();
+    });
+
+    const postForm = document.getElementById('post-form');
+    if (postForm) {
+      postForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const app = document.getElementById('f-app').value.trim();
+        const category = document.getElementById('f-category').value;
+        const code = document.getElementById('f-code').value.trim().toUpperCase();
+        const valueInr = Number(document.getElementById('f-value').value) || 100;
+        const benefit = document.getElementById('f-benefit').value.trim();
+        const minReq = document.getElementById('f-min').value.trim() || 'Valid for new users during signup';
+        const author = document.getElementById('f-author').value.trim();
+        const stepsRaw = document.getElementById('f-steps').value.trim();
+
+        const newOffer = {
+          id: 'user-' + Date.now(),
+          app,
+          category,
+          code,
+          benefit,
+          valueInr,
+          referrerBonus: 'Check in-app referral terms',
+          referrerValueInr: Math.round(valueInr * 0.6),
+          minReq,
+          author,
+          verifiedYes: 1,
+          verifiedNo: 0,
+          lastVerified: todayIso(),
+          featured: false,
+          steps: stepsRaw ? [stepsRaw] : [
+            `Install ${app} and start registering a new account.`,
+            `Enter referral code ${code} during initial signup.`,
+            `Complete the qualifying requirement (${minReq}).`
+          ]
+        };
+
+        state.offers.push(newOffer);
+        state.category = 'All';
+        persistState();
+        renderCategories();
+        renderOffers();
+        postForm.reset();
+        document.getElementById('modal-post')?.classList.add('is-hidden');
+        showToast(`Added ${app} (${code}) to your local directory! Email us via Contact to publish sitewide.`);
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['modal-guide', 'modal-post', 'drawer-saved'].forEach(id => {
+          document.getElementById(id)?.classList.add('is-hidden');
+        });
+      }
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', init);
+})();
