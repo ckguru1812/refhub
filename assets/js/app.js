@@ -137,6 +137,30 @@
         'Confirm referral code lpkepnRA7y (exact case) and choose Home Delivery or a Pick-up Point.',
         'Place your first qualifying order to unlock your active new-user benefit.'
       ]
+    },
+    {
+      id: 'phonepe-india',
+      app: 'PhonePe',
+      category: 'Fintech & UPI',
+      code: 'f2yuvhbn',
+      benefit: 'Active UPI welcome cashback & rewards on your first eligible UPI payment',
+      valueInr: 100,
+      referrerBonus: 'Active UPI referral cashback (check in-app)',
+      referrerValueInr: 100,
+      minReq: 'Brand-new PhonePe user; link bank account & complete first UPI payment',
+      link: 'https://phon.pe/f2yuvhbn',
+      guideUrl: '/phonepe-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified PhonePe invite link before installing the app so code f2yuvhbn tracks automatically.',
+        'Register with a bank-linked Indian mobile number not previously used on PhonePe.',
+        'Link your primary bank account and set up your UPI PIN.',
+        'Complete your first eligible UPI transaction to unlock the active reward shown in PhonePe.'
+      ]
     }
   ];
 
@@ -146,7 +170,8 @@
     { id: 'cred-india', label: 'CRED (Fintech & UPI)', signupInr: 100, referInr: 250 },
     { id: 'dmart-ready-india', label: 'DMart Ready (Shopping)', signupInr: 150, referInr: 150 },
     { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
-    { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 }
+    { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 },
+    { id: 'phonepe-india', label: 'PhonePe (UPI)', signupInr: 100, referInr: 100 }
   ];
 
   let state = {
