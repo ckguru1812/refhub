@@ -234,6 +234,31 @@
         'Confirm referral code JITE0270 in the Referral / Promo Code field at checkout.',
         'Complete payment and activate your included OTT, dining, travel, and shopping benefits.'
       ]
+    },
+    {
+      id: 'makemytrip-india',
+      app: 'MakeMyTrip',
+      category: 'Travel & Rides',
+      code: '',
+      linkOnly: true,
+      benefit: 'Active myCash wallet credits & first-booking travel offers on mobile app signup',
+      valueInr: 150,
+      referrerBonus: 'Active myCash & travel coupons (check in-app)',
+      referrerValueInr: 200,
+      minReq: 'Brand-new MakeMyTrip mobile app user in India; install & register via invite link',
+      link: 'https://app.mmyt.co/Xm2V/5aa2eduh',
+      guideUrl: '/makemytrip-referral-link.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified MakeMyTrip invite link on your smartphone (mobile app only).',
+        'Install the official MakeMyTrip app from Play Store or App Store via the redirect.',
+        'Register with a new Indian mobile number and complete OTP verification.',
+        'Check your myCash balance in the wallet and apply it on your next eligible travel booking.'
+      ]
     }
   ];
 
@@ -247,7 +272,8 @@
     { id: 'phonepe-india', label: 'PhonePe (UPI)', signupInr: 100, referInr: 100 },
     { id: 'gpay-india', label: 'Google Pay / GPay (UPI)', signupInr: 100, referInr: 150 },
     { id: 'timezone-fun-app', label: 'Timezone Fun App (Gaming)', signupInr: 250, referInr: 250 },
-    { id: 'times-prime-india', label: 'Times Prime (Subscriptions)', signupInr: 300, referInr: 300 }
+    { id: 'times-prime-india', label: 'Times Prime (Subscriptions)', signupInr: 300, referInr: 300 },
+    { id: 'makemytrip-india', label: 'MakeMyTrip (Travel)', signupInr: 150, referInr: 200 }
   ];
 
   let state = {
