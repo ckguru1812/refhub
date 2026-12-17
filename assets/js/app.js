@@ -332,6 +332,30 @@
         'Select your city and check Wallet / Offers to confirm your welcome service voucher.',
         'Book your first eligible home service before the voucher expires (typically 28 days).'
       ]
+    },
+    {
+      id: 'uber-india',
+      app: 'Uber',
+      category: 'Travel & Rides',
+      code: 'gbkt5ubukm43',
+      benefit: 'Active new-rider trip discount on your first eligible Uber rides via Wallet -> Promotions',
+      valueInr: 150,
+      referrerBonus: 'Active ride discount after friend completes first trip (check in-app)',
+      referrerValueInr: 150,
+      minReq: 'Brand-new Uber rider; add code gbkt5ubukm43 in Wallet -> Promotions before first ride',
+      link: 'https://referrals.uber.com/refer?id=gbkt5ubukm43',
+      guideUrl: '/uber-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified Uber invite link on your smartphone before creating your account.',
+        'Install the official Uber app and sign up as a new rider with a fresh mobile number.',
+        'Open Account -> Wallet -> Promotions and verify referral code gbkt5ubukm43 is added.',
+        'Request your first personal Uber ride; your active welcome discount applies automatically.'
+      ]
     }
   ];
 
@@ -349,7 +373,8 @@
     { id: 'makemytrip-india', label: 'MakeMyTrip (Travel)', signupInr: 150, referInr: 200 },
     { id: 'goibibo-india', label: 'Goibibo (Travel)', signupInr: 150, referInr: 250 },
     { id: 'airtel-wifi-india', label: 'Airtel WiFi (Broadband)', signupInr: 300, referInr: 300 },
-    { id: 'urban-company-india', label: 'Urban Company (Home Services)', signupInr: 100, referInr: 100 }
+    { id: 'urban-company-india', label: 'Urban Company (Home Services)', signupInr: 100, referInr: 100 },
+    { id: 'uber-india', label: 'Uber (Rides)', signupInr: 150, referInr: 150 }
   ];
 
   let state = {
