@@ -12,7 +12,8 @@
     'Shopping',
     'Travel & Rides',
     'Subscriptions',
-    'Entertainment'
+    'Entertainment',
+    'Home Services'
   ];
 
   // Live editorial verified listings (only real, verified codes — zero fake demo apps)
@@ -307,6 +308,30 @@
         'Complete installation and activation of your new Airtel WiFi / Xstream Fiber service.',
         'Open Airtel Thanks app -> My Coupons and apply your discount coupon on your next bill payment.'
       ]
+    },
+    {
+      id: 'urban-company-india',
+      app: 'Urban Company',
+      category: 'Home Services',
+      code: '9313wrlp',
+      benefit: 'Active welcome service voucher / UC Credits on your first salon, cleaning, or repair booking',
+      valueInr: 100,
+      referrerBonus: 'Active referral reward after first completed service (check in-app)',
+      referrerValueInr: 100,
+      minReq: 'Brand-new Urban Company user in serviceable city; install via invite link & book within validity',
+      link: 'https://m.urbancompany.com/ImbW/9313wrlp',
+      guideUrl: '/urban-company-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified Urban Company invite link on your phone before installing so code 9313wrlp tracks automatically.',
+        'Download the official Urban Company app and register with a new Indian mobile number via OTP.',
+        'Select your city and check Wallet / Offers to confirm your welcome service voucher.',
+        'Book your first eligible home service before the voucher expires (typically 28 days).'
+      ]
     }
   ];
 
@@ -323,7 +348,8 @@
     { id: 'times-prime-india', label: 'Times Prime (Subscriptions)', signupInr: 300, referInr: 300 },
     { id: 'makemytrip-india', label: 'MakeMyTrip (Travel)', signupInr: 150, referInr: 200 },
     { id: 'goibibo-india', label: 'Goibibo (Travel)', signupInr: 150, referInr: 250 },
-    { id: 'airtel-wifi-india', label: 'Airtel WiFi (Broadband)', signupInr: 300, referInr: 300 }
+    { id: 'airtel-wifi-india', label: 'Airtel WiFi (Broadband)', signupInr: 300, referInr: 300 },
+    { id: 'urban-company-india', label: 'Urban Company (Home Services)', signupInr: 100, referInr: 100 }
   ];
 
   let state = {
