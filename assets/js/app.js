@@ -161,6 +161,30 @@
         'Link your primary bank account and set up your UPI PIN.',
         'Complete your first eligible UPI transaction to unlock the active reward shown in PhonePe.'
       ]
+    },
+    {
+      id: 'gpay-india',
+      app: 'Google Pay (GPay)',
+      category: 'Fintech & UPI',
+      code: 'dM0fG',
+      benefit: 'Active UPI welcome cashback on your first qualifying Google Pay payment',
+      valueInr: 100,
+      referrerBonus: 'Active UPI referral cashback (check in-app)',
+      referrerValueInr: 150,
+      minReq: 'Brand-new GPay user; apply code dM0fG before first UPI payment',
+      link: 'https://gpay.app.goo.gl/invite-dM0fG',
+      guideUrl: '/gpay-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified Google Pay invite link before installing or creating your account.',
+        'Register with your bank-linked Indian mobile number and Google account.',
+        'Confirm referral code dM0fG (exact case) under Profile -> Referral code.',
+        'Link your bank account and send your first eligible UPI payment to unlock your cashback.'
+      ]
     }
   ];
 
@@ -171,7 +195,8 @@
     { id: 'dmart-ready-india', label: 'DMart Ready (Shopping)', signupInr: 150, referInr: 150 },
     { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
     { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 },
-    { id: 'phonepe-india', label: 'PhonePe (UPI)', signupInr: 100, referInr: 100 }
+    { id: 'phonepe-india', label: 'PhonePe (UPI)', signupInr: 100, referInr: 100 },
+    { id: 'gpay-india', label: 'Google Pay / GPay (UPI)', signupInr: 100, referInr: 150 }
   ];
 
   let state = {
