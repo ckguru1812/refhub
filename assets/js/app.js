@@ -87,13 +87,39 @@
         'Enter referral code OS0270 in the invite field if not pre-filled.',
         'Complete the qualifying wallet top-up shown in the app and place your first order before midnight.'
       ]
+    },
+    {
+      id: 'cred-india',
+      app: 'CRED',
+      category: 'Fintech & UPI',
+      code: '',
+      linkOnly: true,
+      validUntil: '2026-12-27',
+      benefit: 'Active cashback reward on your first bill payment (link valid 10 days, until Dec 27, 2026)',
+      valueInr: 100,
+      referrerBonus: 'Active referral cashback (check in-app)',
+      referrerValueInr: 250,
+      minReq: 'First-time CRED applicant with 750+ credit score; first payment ₹100+',
+      link: 'https://app.cred.club/spQx/ccwu3pq4',
+      guideUrl: '/cred-referral-link.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the active CRED invite link directly on your phone (no manual code required).',
+        'Install CRED and register with your Indian mobile number.',
+        'Pass CRED\'s soft credit score check (typically 750+).',
+        'Complete your first qualifying payment (typically ₹100+) before Dec 27, 2026.'
+      ]
     }
   ];
 
   // Category-level typical estimate presets for the Welcome Bonus Calculator
   const CALC_PRESETS = [
     { id: 'groww-india', label: 'Groww (Investing)', signupInr: 300, referInr: 200 },
-    { id: 'cat-upi', label: 'UPI & Payments App (Est.)', signupInr: 150, referInr: 100 },
+    { id: 'cred-india', label: 'CRED (Fintech & UPI)', signupInr: 100, referInr: 250 },
     { id: 'cat-ai', label: 'AI & SaaS Tool (Est.)', signupInr: 500, referInr: 300 },
     { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
     { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 }
@@ -107,7 +133,7 @@
     votes: {},
     saved: [],
     redeemed: [],
-    calcSelected: ['groww-india', 'cat-upi', 'cat-ai'],
+    calcSelected: ['groww-india', 'cred-india', 'firstclub-india'],
     calcFriends: 3,
     currency: 'INR'
   };
@@ -291,10 +317,15 @@
             <p class="offer-benefit">${escapeHtml(o.benefit)}</p>
             <p class="offer-req"><strong>Eligibility:</strong> ${escapeHtml(o.minReq)}</p>
 
+            ${o.linkOnly ? `
+            <div class="code-box">
+              <span class="code-value" style="font-size:0.84rem;color:var(--brand-hover);">Invite Link Only${o.validUntil ? ' &bull; Till ' + escapeHtml(o.validUntil) : ''}</span>
+              <a href="${escapeHtml(o.link)}" target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary btn-sm">Open Link &rarr;</a>
+            </div>` : `
             <div class="code-box">
               <code class="code-value">${escapeHtml(o.code)}</code>
               <button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy Code</button>
-            </div>
+            </div>`}
           </div>
 
           <div class="offer-footer">
@@ -367,7 +398,7 @@
             <button type="button" class="icon-btn" data-action="save" data-id="${escapeHtml(o.id)}">Remove</button>
           </div>
           <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
-            <button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy ${escapeHtml(o.code)}</button>
+            ${o.linkOnly ? `<a href="${escapeHtml(o.link)}" target="_blank" rel="noopener noreferrer nofollow" class="btn btn-primary btn-sm">Open Invite Link &rarr;</a>` : `<button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy ${escapeHtml(o.code)}</button>`}
             <button type="button" class="icon-btn" data-action="toggle-redeemed" data-id="${escapeHtml(o.id)}">${done ? '&#10003; Redeemed' : 'Mark Redeemed'}</button>
           </div>
         </div>
