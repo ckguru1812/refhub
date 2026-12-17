@@ -210,6 +210,30 @@
         'Link your Timezone Powercard (or create a digital card) and complete your first qualifying reload.',
         'Check My Vouchers inside the Fun App to redeem your Buddy Bonus game credits.'
       ]
+    },
+    {
+      id: 'times-prime-india',
+      app: 'Times Prime',
+      category: 'Subscriptions',
+      code: 'JITE0270',
+      benefit: 'Active instant referral discount on your first Times Prime annual membership pack',
+      valueInr: 300,
+      referrerBonus: 'Active referral reward (check in-app)',
+      referrerValueInr: 300,
+      minReq: 'Brand-new Times Prime user purchasing first membership pack; apply code JITE0270 at checkout',
+      link: 'https://tp.sng.link/Ed2xs/qfiy/t5wr?_p=JITE0270',
+      guideUrl: '/times-prime-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified Times Prime invite link so referral code JITE0270 links automatically.',
+        'Sign up with a new Indian mobile number on the Times Prime app or website.',
+        'Confirm referral code JITE0270 in the Referral / Promo Code field at checkout.',
+        'Complete payment and activate your included OTT, dining, travel, and shopping benefits.'
+      ]
     }
   ];
 
@@ -222,7 +246,8 @@
     { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 },
     { id: 'phonepe-india', label: 'PhonePe (UPI)', signupInr: 100, referInr: 100 },
     { id: 'gpay-india', label: 'Google Pay / GPay (UPI)', signupInr: 100, referInr: 150 },
-    { id: 'timezone-fun-app', label: 'Timezone Fun App (Gaming)', signupInr: 250, referInr: 250 }
+    { id: 'timezone-fun-app', label: 'Timezone Fun App (Gaming)', signupInr: 250, referInr: 250 },
+    { id: 'times-prime-india', label: 'Times Prime (Subscriptions)', signupInr: 300, referInr: 300 }
   ];
 
   let state = {
