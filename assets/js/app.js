@@ -113,6 +113,30 @@
         'Pass CRED\'s soft credit score check (typically 750+).',
         'Complete your first qualifying payment (typically ₹100+) before Dec 27, 2026.'
       ]
+    },
+    {
+      id: 'dmart-ready-india',
+      app: 'DMart Ready',
+      category: 'Shopping',
+      code: 'lpkepnRA7y',
+      benefit: 'Active new-user referral benefit on online grocery & supermarket orders',
+      valueInr: 150,
+      referrerBonus: 'Active referral reward (check in-app)',
+      referrerValueInr: 150,
+      minReq: 'Brand-new DMart Ready user in serviceable PIN code; complete first qualifying order',
+      link: 'https://dl.dmart.in/lpkepnRA7y',
+      guideUrl: '/dmart-ready-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Open the verified DMart Ready invite link before installing or creating your account.',
+        'Register with a brand-new mobile number and verify via OTP.',
+        'Confirm referral code lpkepnRA7y (exact case) and choose Home Delivery or a Pick-up Point.',
+        'Place your first qualifying order to unlock your active new-user benefit.'
+      ]
     }
   ];
 
@@ -120,7 +144,7 @@
   const CALC_PRESETS = [
     { id: 'groww-india', label: 'Groww (Investing)', signupInr: 300, referInr: 200 },
     { id: 'cred-india', label: 'CRED (Fintech & UPI)', signupInr: 100, referInr: 250 },
-    { id: 'cat-ai', label: 'AI & SaaS Tool (Est.)', signupInr: 500, referInr: 300 },
+    { id: 'dmart-ready-india', label: 'DMart Ready (Shopping)', signupInr: 150, referInr: 150 },
     { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
     { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 }
   ];
