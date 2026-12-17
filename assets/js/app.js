@@ -283,6 +283,30 @@
         'Confirm referral code wp5xxrk4 (exact lowercase) during signup if prompted.',
         'Check your goCash wallet balance and apply it on your next eligible flight, hotel, or bus booking.'
       ]
+    },
+    {
+      id: 'airtel-wifi-india',
+      app: 'Airtel WiFi',
+      category: 'Subscriptions',
+      code: 't9F5Vt',
+      benefit: 'Active Airtel Thanks bill-discount coupon (commonly up to ₹300 off) on new Xstream Fiber activation',
+      valueInr: 300,
+      referrerBonus: 'Active Airtel Thanks coupon (up to ₹300)',
+      referrerValueInr: 300,
+      minReq: 'New Airtel WiFi / Xstream Fiber connection booked via invite link across India',
+      link: 'http://u.airtel.in/t9F5Vt',
+      guideUrl: '/airtel-wifi-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Tap the verified Airtel WiFi invite link before booking your new broadband connection.',
+        'Submit your installation address and mobile number (or enter code t9F5Vt in exact mixed case if prompted).',
+        'Complete installation and activation of your new Airtel WiFi / Xstream Fiber service.',
+        'Open Airtel Thanks app -> My Coupons and apply your discount coupon on your next bill payment.'
+      ]
     }
   ];
 
@@ -298,7 +322,8 @@
     { id: 'timezone-fun-app', label: 'Timezone Fun App (Gaming)', signupInr: 250, referInr: 250 },
     { id: 'times-prime-india', label: 'Times Prime (Subscriptions)', signupInr: 300, referInr: 300 },
     { id: 'makemytrip-india', label: 'MakeMyTrip (Travel)', signupInr: 150, referInr: 200 },
-    { id: 'goibibo-india', label: 'Goibibo (Travel)', signupInr: 150, referInr: 250 }
+    { id: 'goibibo-india', label: 'Goibibo (Travel)', signupInr: 150, referInr: 250 },
+    { id: 'airtel-wifi-india', label: 'Airtel WiFi (Broadband)', signupInr: 300, referInr: 300 }
   ];
 
   let state = {
