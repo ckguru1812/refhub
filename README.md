@@ -2,24 +2,33 @@
 
 **Live Website:** [https://myreferralcode.com](https://myreferralcode.com)
 
-MyReferralCode is a community-verified directory of working referral codes, invite links, and signup bonuses across UPI, fintech, investing, AI, shopping, travel, and subscription apps.
+MyReferralCode is a fast, static directory of verified referral codes, working invite links, and step-by-step signup bonus guides hosted on GitHub Pages.
 
-## Features
+## Key Highlights
 
-- **Live Community Verification:** Real-time working vs. expired voting with automatic success rate percentages and last-verified dates.
-- **Step-by-Step Redemption Guides:** Clear signup instructions, minimum qualifying requirements, and new-user vs. referrer reward breakdowns.
-- **Bonus Savings Calculator:** Estimate combined signup cashback and friend referral earnings in INR or USD.
-- **Side-by-Side Comparison:** Compare up to 3 offers at once across bonus value, eligibility, and verification score.
-- **Saved Codes Vault:** Bookmark offers and track redeemed codes locally in the browser.
-- **SEO & AI Overview Ready:** Built with semantic HTML5, Open Graph tags, `robots.txt`, `sitemap.xml`, and `WebSite`, `HowTo`, and `FAQPage` JSON-LD structured data.
+- **Zero External CSS/Icon Runtime Overhead:** Uses a lightweight shared stylesheet (`/assets/css/styles.css`) and deferred JavaScript (`/assets/js/app.js`) for near-instant Core Web Vitals.
+- **Technical SEO & AI Overview Structure:** Clean canonical URLs, Open Graph & Twitter preview image (`/assets/og-image.png`), `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest`, and `WebSite`, `Organization`, `BreadcrumbList`, `Article`, `HowTo`, and `FAQPage` JSON-LD structured data.
+- **Honest Verification Standards:** Only live, checked codes are published with explicit last-verified dates and eligibility rules.
 
 ## Repository Structure
 
 ```text
 ├── CNAME                           # Custom domain config (do not delete)
-├── index.html                      # Main homepage & interactive referral directory
-├── robots.txt                      # Search engine crawler instructions
-├── sitemap.xml                     # XML sitemap for Google Search Console
-├── about.html                      # About & editorial verification policy
+├── google459b310ff6e0d571.html     # Google Search Console verification file (do not delete)
+├── index.html                      # Main homepage & interactive directory
+├── groww-referral-code.html        # Dedicated verified Groww referral code guide
+├── about.html                      # Editorial & verification policy
+├── contact.html                    # Code submissions & correction reporting
 ├── privacy-policy.html             # Privacy & referral disclosure policy
-└── <app-name>-referral-code.html   # Dedicated static landing pages per app
+├── 404.html                        # Branded custom 404 page for GitHub Pages
+├── robots.txt                      # Search engine crawler instructions
+├── sitemap.xml                     # XML sitemap for Google & Bing Search Console
+├── site.webmanifest                # Web app & mobile icon manifest
+├── llms.txt                        # Structured site summary for AI search crawlers
+├── favicon.ico / favicon-*.png     # Ribbon M favicons & apple-touch-icon.png
+├── logo-icon.png / logo.png        # Optimized ribbon M brand assets
+└── assets/
+    ├── css/styles.css              # Shared responsive design system
+    ├── js/app.js                   # Deferred interactive JS (?q= search, vault, calculator)
+    └── og-image.png                # 1200x630 Open Graph / social preview card
+```
