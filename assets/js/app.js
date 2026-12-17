@@ -63,6 +63,30 @@
         'Confirm referral code ILLBJL is applied and check delivery availability for your PIN code.',
         'Place your first qualifying grocery order to unlock your active welcome benefit.'
       ]
+    },
+    {
+      id: 'milkbasket-india',
+      app: 'Milkbasket',
+      category: 'Subscriptions',
+      code: 'OS0270',
+      benefit: 'Active new-user wallet benefit & morning 7 AM grocery delivery trial',
+      valueInr: 150,
+      referrerBonus: 'Wallet credit / referral reward (check in-app)',
+      referrerValueInr: 150,
+      minReq: 'Brand-new user in serviceable society; apply during signup & top up wallet',
+      link: 'https://milkbasket.u9ilnk.me/d/mF5b8wMaL4',
+      guideUrl: '/milkbasket-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Open the verified Milkbasket invite link before installing or creating your account.',
+        'Register with a new mobile number, verify via OTP, and confirm society delivery coverage.',
+        'Enter referral code OS0270 in the invite field if not pre-filled.',
+        'Complete the qualifying wallet top-up shown in the app and place your first order before midnight.'
+      ]
     }
   ];
 
@@ -72,7 +96,7 @@
     { id: 'cat-upi', label: 'UPI & Payments App (Est.)', signupInr: 150, referInr: 100 },
     { id: 'cat-ai', label: 'AI & SaaS Tool (Est.)', signupInr: 500, referInr: 300 },
     { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
-    { id: 'cat-shop', label: 'Shopping & Cashback (Est.)', signupInr: 250, referInr: 150 }
+    { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 }
   ];
 
   let state = {
