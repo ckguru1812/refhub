@@ -11,7 +11,8 @@
     'Food & Delivery',
     'Shopping',
     'Travel & Rides',
-    'Subscriptions'
+    'Subscriptions',
+    'Entertainment'
   ];
 
   // Live editorial verified listings (only real, verified codes — zero fake demo apps)
@@ -185,6 +186,30 @@
         'Confirm referral code dM0fG (exact case) under Profile -> Referral code.',
         'Link your bank account and send your first eligible UPI payment to unlock your cashback.'
       ]
+    },
+    {
+      id: 'timezone-fun-app',
+      app: 'Timezone Fun App',
+      category: 'Entertainment',
+      code: 'TZLFGRHY3',
+      benefit: 'Active Buddy Bonus game credits e-voucher on your first Powercard reload',
+      valueInr: 250,
+      referrerBonus: 'Active Buddy Bonus credits (check in-app)',
+      referrerValueInr: 250,
+      minReq: 'Brand-new Timezone Fun App user; enter code TZLFGRHY3 during signup & complete first Powercard reload',
+      link: '',
+      guideUrl: '/timezone-fun-app-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Download the official Timezone Fun App from the Google Play Store or Apple App Store.',
+        'Create a new account and enter referral code TZLFGRHY3 in the Referral Code field during signup.',
+        'Link your Timezone Powercard (or create a digital card) and complete your first qualifying reload.',
+        'Check My Vouchers inside the Fun App to redeem your Buddy Bonus game credits.'
+      ]
     }
   ];
 
@@ -196,7 +221,8 @@
     { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
     { id: 'milkbasket-india', label: 'Milkbasket (Subscriptions)', signupInr: 150, referInr: 150 },
     { id: 'phonepe-india', label: 'PhonePe (UPI)', signupInr: 100, referInr: 100 },
-    { id: 'gpay-india', label: 'Google Pay / GPay (UPI)', signupInr: 100, referInr: 150 }
+    { id: 'gpay-india', label: 'Google Pay / GPay (UPI)', signupInr: 100, referInr: 150 },
+    { id: 'timezone-fun-app', label: 'Timezone Fun App (Gaming)', signupInr: 250, referInr: 250 }
   ];
 
   let state = {
