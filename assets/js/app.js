@@ -39,6 +39,30 @@
         'Complete paperless PAN and Aadhaar e-KYC and link your primary bank account.',
         'Check the Rewards section inside Groww after account activation to view your active signup bonus.'
       ]
+    },
+    {
+      id: 'firstclub-india',
+      app: 'FirstClub',
+      category: 'Food & Delivery',
+      code: 'ILLBJL',
+      benefit: 'Active welcome gift & first-order reward on clean-label groceries',
+      valueInr: 300,
+      referrerBonus: 'Pick a gift (check live in-app terms)',
+      referrerValueInr: 300,
+      minReq: 'Brand-new FirstClub user in serviceable PIN codes (e.g., Bengaluru & Hyderabad)',
+      link: 'https://link.firstclub.co.in/1Ooa/r?deep_link_sub1=ILLBJL&af_sub1=ILLBJL',
+      guideUrl: '/firstclub-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-17',
+      featured: true,
+      steps: [
+        'Open the verified FirstClub invite link before installing or creating your account.',
+        'Register with a brand-new mobile number and verify via OTP.',
+        'Confirm referral code ILLBJL is applied and check delivery availability for your PIN code.',
+        'Place your first qualifying grocery order to unlock your active welcome benefit.'
+      ]
     }
   ];
 
@@ -47,7 +71,7 @@
     { id: 'groww-india', label: 'Groww (Investing)', signupInr: 300, referInr: 200 },
     { id: 'cat-upi', label: 'UPI & Payments App (Est.)', signupInr: 150, referInr: 100 },
     { id: 'cat-ai', label: 'AI & SaaS Tool (Est.)', signupInr: 500, referInr: 300 },
-    { id: 'cat-food', label: 'Food & Delivery App (Est.)', signupInr: 150, referInr: 100 },
+    { id: 'firstclub-india', label: 'FirstClub (Grocery)', signupInr: 300, referInr: 300 },
     { id: 'cat-shop', label: 'Shopping & Cashback (Est.)', signupInr: 250, referInr: 150 }
   ];
 
