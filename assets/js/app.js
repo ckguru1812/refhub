@@ -7,7 +7,6 @@
     'All',
     'Investing',
     'Fintech & UPI',
-    'AI & SaaS',
     'Food & Delivery',
     'Shopping',
     'Travel & Rides',
