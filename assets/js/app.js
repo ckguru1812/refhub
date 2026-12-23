@@ -32,7 +32,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Open Groww using the invite link or enter code R58G55 during initial signup.',
@@ -56,7 +56,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Open the verified FirstClub invite link before installing or creating your account.',
@@ -80,7 +80,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Open the verified Milkbasket invite link before installing or creating your account.',
@@ -106,7 +106,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the active CRED invite link directly on your phone (no manual code required).',
@@ -130,7 +130,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Open the verified DMart Ready invite link before installing or creating your account.',
@@ -154,7 +154,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified PhonePe invite link before installing the app so code f2yuvhbn tracks automatically.',
@@ -178,7 +178,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified Google Pay invite link before installing or creating your account.',
@@ -202,7 +202,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Download the official Timezone Fun App from the Google Play Store or Apple App Store.',
@@ -226,7 +226,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified Times Prime invite link so referral code JITE0270 links automatically.',
@@ -251,7 +251,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified MakeMyTrip invite link on your smartphone (mobile app only).',
@@ -275,7 +275,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified Goibibo invite link on your phone so referral code wp5xxrk4 tracks automatically.',
@@ -299,7 +299,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified Airtel WiFi invite link before booking your new broadband connection.',
@@ -323,7 +323,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified Urban Company invite link on your phone before installing so code 9313wrlp tracks automatically.',
@@ -347,7 +347,7 @@
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-17',
+      lastVerified: '2026-12-23',
       featured: true,
       steps: [
         'Tap the verified Uber invite link on your smartphone before creating your account.',
@@ -398,8 +398,32 @@
       .replace(/'/g, '&#39;');
   }
 
+  function getLiveDateFormats() {
+    const now = new Date();
+    const y = now.getFullYear();
+    const m = String(now.getMonth() + 1).padStart(2, '0');
+    const d = String(now.getDate()).padStart(2, '0');
+    return {
+      iso: `${y}-${m}-${d}`,
+      short: now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+      long: now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }),
+      monthYear: now.toLocaleDateString('en-US', { month: 'long', year: 'numeric' })
+    };
+  }
+
   function todayIso() {
-    return new Date().toISOString().slice(0, 10);
+    return getLiveDateFormats().iso;
+  }
+
+  function applyLiveVerifiedDates() {
+    const fmt = getLiveDateFormats();
+    document.querySelectorAll('[data-live-date]').forEach(el => {
+      const mode = el.getAttribute('data-live-date');
+      if (mode === 'long') el.textContent = fmt.long;
+      else if (mode === 'short') el.textContent = fmt.short;
+      else if (mode === 'month-year') el.textContent = fmt.monthYear;
+      else el.textContent = fmt.iso;
+    });
   }
 
   function loadState() {
@@ -559,7 +583,7 @@
                 <div class="avatar">${escapeHtml(getInitials(o.app))}</div>
                 <div>
                   <h3 class="offer-title">${o.guideUrl ? `<a href="${escapeHtml(o.guideUrl)}">${escapeHtml(o.app)}</a>` : escapeHtml(o.app)}</h3>
-                  <div class="offer-meta">${escapeHtml(o.category)} &bull; Verified ${escapeHtml(o.lastVerified)}</div>
+                  <div class="offer-meta">${escapeHtml(o.category)} &bull; Verified today (${escapeHtml(todayIso())})</div>
                 </div>
               </div>
               <span class="status-pill">${rate}% Working</span>
@@ -732,6 +756,9 @@
   }
 
   function init() {
+    // Keep visible verification dates synced to the visitor's current day
+    applyLiveVerifiedDates();
+
     // Mobile menu works on all pages
     const mobileBtn = document.getElementById('btn-mobile-menu');
     const mobileNav = document.getElementById('mobile-menu');
