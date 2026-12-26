@@ -1,34 +1,31 @@
 # MyReferralCode
 
-**Live Website:** [https://myreferralcode.com](https://myreferralcode.com)
+**Live Website:** [https://myreferralcode.com](https://myreferralcode.com) | **RSS Feed:** [https://myreferralcode.com/feed.xml](https://myreferralcode.com/feed.xml) | **LLM Index:** [https://myreferralcode.com/llms.txt](https://myreferralcode.com/llms.txt)
 
-MyReferralCode is a fast, static directory of verified referral codes, working invite links, and step-by-step signup bonus guides hosted on GitHub Pages.
+MyReferralCode is a fast, static directory of verified Indian app referral codes, working invite links, and step-by-step signup bonus guides hosted on GitHub Pages.
+
+## Verified Referral Guides (14 Live Pages)
+
+| Verified Referral Guide | Path |
+| :--- | :--- |
+| [Airtel WiFi Referral Code "t9F5Vt" (2026) — Fiber Discount](https://myreferralcode.com/airtel-wifi-referral-code.html) | `/airtel-wifi-referral-code.html` |
+| [CRED Referral Link (2026) — Verified Signup Cashback Guide](https://myreferralcode.com/cred-referral-link.html) | `/cred-referral-link.html` |
+| [DMart Ready Referral Code "lpkepnRA7y" (2026) — Signup Bonus](https://myreferralcode.com/dmart-ready-referral-code.html) | `/dmart-ready-referral-code.html` |
+| [FirstClub Referral Code "ILLBJL" (2026) — Welcome Gift Guide](https://myreferralcode.com/firstclub-referral-code.html) | `/firstclub-referral-code.html` |
+| [Goibibo Referral Code "wp5xxrk4" (2026) — goCash Bonus Guide](https://myreferralcode.com/goibibo-referral-code.html) | `/goibibo-referral-code.html` |
+| [Google Pay (GPay) Referral Code "dM0fG" (2026) — UPI Cashback](https://myreferralcode.com/gpay-referral-code.html) | `/gpay-referral-code.html` |
+| [Groww Referral Code "R58G55" (2026) — Signup Bonus & Guide](https://myreferralcode.com/groww-referral-code.html) | `/groww-referral-code.html` |
+| [MakeMyTrip Referral Link (2026) — myCash Signup Bonus Guide](https://myreferralcode.com/makemytrip-referral-link.html) | `/makemytrip-referral-link.html` |
+| [Milkbasket Referral Code "OS0270" (2026) — Signup Bonus Guide](https://myreferralcode.com/milkbasket-referral-code.html) | `/milkbasket-referral-code.html` |
+| [PhonePe Referral Code "f2yuvhbn" (2026) — UPI Cashback Guide](https://myreferralcode.com/phonepe-referral-code.html) | `/phonepe-referral-code.html` |
+| [Times Prime Referral Code "JITE0270" (2026) — Membership Off](https://myreferralcode.com/times-prime-referral-code.html) | `/times-prime-referral-code.html` |
+| [Timezone Fun App Referral Code "TZLFGRHY3" (2026) — Bonus](https://myreferralcode.com/timezone-fun-app-referral-code.html) | `/timezone-fun-app-referral-code.html` |
+| [Uber Referral Code "gbkt5ubukm43" (2026) — First Ride Offer](https://myreferralcode.com/uber-referral-code.html) | `/uber-referral-code.html` |
+| [Urban Company Referral Code "9313wrlp" (2026) — First Booking](https://myreferralcode.com/urban-company-referral-code.html) | `/urban-company-referral-code.html` |
 
 ## Key Highlights
 
-- **Zero External CSS/Icon Runtime Overhead:** Uses a lightweight shared stylesheet (`/assets/css/styles.css`) and deferred JavaScript (`/assets/js/app.js`) for near-instant Core Web Vitals.
-- **Technical SEO & AI Overview Structure:** Clean canonical URLs, Open Graph & Twitter preview image (`/assets/og-image.png`), `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest`, and `WebSite`, `Organization`, `BreadcrumbList`, `Article`, `HowTo`, and `FAQPage` JSON-LD structured data.
-- **Honest Verification Standards:** Only live, checked codes are published with explicit last-verified dates and eligibility rules.
-
-## Repository Structure
-
-```text
-├── CNAME                           # Custom domain config (do not delete)
-├── google459b310ff6e0d571.html     # Google Search Console verification file (do not delete)
-├── index.html                      # Main homepage & interactive directory
-├── groww-referral-code.html        # Dedicated verified Groww referral code guide
-├── about.html                      # Editorial & verification policy
-├── contact.html                    # Code submissions & correction reporting
-├── privacy-policy.html             # Privacy & referral disclosure policy
-├── 404.html                        # Branded custom 404 page for GitHub Pages
-├── robots.txt                      # Search engine crawler instructions
-├── sitemap.xml                     # XML sitemap for Google & Bing Search Console
-├── site.webmanifest                # Web app & mobile icon manifest
-├── llms.txt                        # Structured site summary for AI search crawlers
-├── favicon.ico / favicon-*.png     # Ribbon M favicons & apple-touch-icon.png
-├── logo-icon.png / logo.png        # Optimized ribbon M brand assets
-└── assets/
-    ├── css/styles.css              # Shared responsive design system
-    ├── js/app.js                   # Deferred interactive JS (?q= search, vault, calculator)
-    └── og-image.png                # 1200x630 Open Graph / social preview card
-```
+- **Zero External CSS/Icon Runtime Overhead:** Lightweight shared stylesheet (`/assets/css/styles.css`) and deferred JavaScript (`/assets/js/app.js`) for fast Core Web Vitals.
+- **Technical SEO & AI Overview Ready:** Clean canonical URLs, `robots.txt`, `sitemap.xml`, `feed.xml`, `llms.txt`, `site.webmanifest`, IndexNow verification, and `WebSite`, `Organization`, `WebPage`, `BreadcrumbList`, `Article`, `HowTo`, `FAQPage`, and `SpeakableSpecification` JSON-LD.
+- **Automated Search Engine Sync:** GitHub Actions workflow (`.github/workflows/seo-automation.yml`) automatically submits `sitemap.xml` via Google Search Console API and pings IndexNow on every push and daily.
+- **Honest Verification Standards:** Only checked, live referral codes and invite links are published with transparent eligibility rules and last-verified dates.
