@@ -786,8 +786,17 @@
     loadState();
     applyQueryFromUrl();
     renderCategories();
-    renderOffers();
-    renderCalculator();
+    const hydrate = () => {
+      renderOffers();
+      renderCalculator();
+    };
+    if (state.search || state.saved.length || state.offers.length > VERIFIED_OFFERS.length) {
+      hydrate();
+    } else if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(hydrate, { timeout: 1200 });
+    } else {
+      setTimeout(hydrate, 80);
+    }
 
     document.addEventListener('click', (e) => {
       const closeBtn = e.target.closest('[data-close]');
