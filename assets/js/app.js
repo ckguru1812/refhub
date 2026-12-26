@@ -95,13 +95,13 @@
       category: 'Fintech & UPI',
       code: '',
       linkOnly: true,
-      validUntil: '2026-12-27',
-      benefit: 'Active cashback reward on your first bill payment (link valid 10 days, until Dec 27, 2026)',
+      validUntil: '2027-01-05',
+      benefit: 'Flat ₹50 off an upcoming bill of ₹100+ (link valid 10 days, until Jan 5, 2027)',
       valueInr: 100,
       referrerBonus: 'Active referral cashback (check in-app)',
       referrerValueInr: 250,
       minReq: 'First-time CRED applicant with 750+ credit score; first payment ₹100+',
-      link: 'https://app.cred.club/spQx/ccwu3pq4',
+      link: 'https://app.cred.club/spQx/sffmmxkw',
       guideUrl: '/cred-referral-link.html',
       author: 'MyReferralCode Editorial',
       verifiedYes: 1,
@@ -112,7 +112,7 @@
         'Tap the active CRED invite link directly on your phone (no manual code required).',
         'Install CRED and register with your Indian mobile number.',
         'Pass CRED\'s soft credit score check (typically 750+).',
-        'Complete your first qualifying payment (typically ₹100+) before Dec 27, 2026.'
+        'Complete your first qualifying payment (typically ₹100+) before Jan 5, 2027.'
       ]
     },
     {
