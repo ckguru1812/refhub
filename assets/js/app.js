@@ -379,6 +379,30 @@
         'Complete paperless PAN & Aadhaar KYC and link your bank account inside the CoinDCX app.',
         'Check the Rewards tab and complete your qualifying first crypto purchase or deposit to unlock the active bonus.'
       ]
+    },
+    {
+      id: 'zerodha-india',
+      app: 'Zerodha (Kite & Coin)',
+      category: 'Investing',
+      code: 'MW4215',
+      benefit: '₹0 online account opening, ₹0 1st-year AMC, ₹0 equity delivery on Kite & 0% Direct Mutual Funds on Coin (+ up to ₹500 transfer refund)',
+      valueInr: 300,
+      referrerBonus: '300 reward points + 10% brokerage share (with 3 referrals/12 mo)',
+      referrerValueInr: 300,
+      minReq: 'Brand-new Zerodha user in India; open https://zerodha.com/open-account?c=MW4215 before entering your mobile number',
+      link: 'https://zerodha.com/open-account?c=MW4215',
+      guideUrl: '/zerodha-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-27',
+      featured: true,
+      steps: [
+        'Click the official Zerodha invite link (https://zerodha.com/open-account?c=MW4215) before entering your mobile number.',
+        'Verify your Indian mobile number and email ID via OTP.',
+        'Complete paperless PAN & DigiLocker Aadhaar e-KYC, link your bank account, and e-sign.',
+        'Log in to both Zerodha Kite (stocks/F&O/IPOs) and Zerodha Coin (0% Direct Mutual Funds) with your single Client ID.'
+      ]
     }
   ];
 
@@ -398,7 +422,8 @@
     { id: 'airtel-wifi-india', label: 'Airtel WiFi (Broadband)', signupInr: 300, referInr: 300 },
     { id: 'urban-company-india', label: 'Urban Company (Home Services)', signupInr: 100, referInr: 100 },
     { id: 'uber-india', label: 'Uber (Rides)', signupInr: 150, referInr: 150 },
-    { id: 'coindcx-india', label: 'CoinDCX (Crypto)', signupInr: 100, referInr: 100 }
+    { id: 'coindcx-india', label: 'CoinDCX (Crypto)', signupInr: 100, referInr: 100 },
+    { id: 'zerodha-india', label: 'Zerodha Kite & Coin (Investing)', signupInr: 300, referInr: 300 }
   ];
 
   let state = {
