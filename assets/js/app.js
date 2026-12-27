@@ -355,6 +355,30 @@
         'Open Account -> Wallet -> Promotions and verify referral code gbkt5ubukm43 is added.',
         'Request your first personal Uber ride; your active welcome discount applies automatically.'
       ]
+    },
+    {
+      id: 'coindcx-india',
+      app: 'CoinDCX',
+      category: 'Investing',
+      code: '57984873',
+      benefit: 'Active crypto welcome bonus & referral rewards on signup (verify live in-app campaign)',
+      valueInr: 100,
+      referrerBonus: 'BTC reward & trading fee commission (check in-app)',
+      referrerValueInr: 100,
+      minReq: 'Brand-new CoinDCX user in India; complete PAN & Aadhaar KYC and qualifying first trade/deposit',
+      link: 'https://invite.coindcx.com/57984873',
+      guideUrl: '/coindcx-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-27',
+      featured: true,
+      steps: [
+        'Tap the verified CoinDCX invite link (https://invite.coindcx.com/57984873) before installing or signing up.',
+        'Register with a brand-new email and Indian mobile number and confirm code 57984873 if prompted.',
+        'Complete paperless PAN & Aadhaar KYC and link your bank account inside the CoinDCX app.',
+        'Check the Rewards tab and complete your qualifying first crypto purchase or deposit to unlock the active bonus.'
+      ]
     }
   ];
 
@@ -373,7 +397,8 @@
     { id: 'goibibo-india', label: 'Goibibo (Travel)', signupInr: 150, referInr: 250 },
     { id: 'airtel-wifi-india', label: 'Airtel WiFi (Broadband)', signupInr: 300, referInr: 300 },
     { id: 'urban-company-india', label: 'Urban Company (Home Services)', signupInr: 100, referInr: 100 },
-    { id: 'uber-india', label: 'Uber (Rides)', signupInr: 150, referInr: 150 }
+    { id: 'uber-india', label: 'Uber (Rides)', signupInr: 150, referInr: 150 },
+    { id: 'coindcx-india', label: 'CoinDCX (Crypto)', signupInr: 100, referInr: 100 }
   ];
 
   let state = {
@@ -786,17 +811,8 @@
     loadState();
     applyQueryFromUrl();
     renderCategories();
-    const hydrate = () => {
-      renderOffers();
-      renderCalculator();
-    };
-    if (state.search || state.saved.length || state.offers.length > VERIFIED_OFFERS.length) {
-      hydrate();
-    } else if ('requestIdleCallback' in window) {
-      window.requestIdleCallback(hydrate, { timeout: 1200 });
-    } else {
-      setTimeout(hydrate, 80);
-    }
+    renderOffers();
+    renderCalculator();
 
     document.addEventListener('click', (e) => {
       const closeBtn = e.target.closest('[data-close]');
