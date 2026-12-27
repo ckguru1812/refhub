@@ -578,7 +578,28 @@
 
     if (list.length === 0) {
       grid.innerHTML = '';
-      if (empty) empty.classList.remove('is-hidden');
+      if (empty) {
+        const qRaw = state.search.trim();
+        const titleEl = document.getElementById('empty-state-title');
+        const descEl = document.getElementById('empty-state-desc');
+        const submitBtn = document.getElementById('btn-empty-submit');
+        if (qRaw) {
+          if (titleEl) titleEl.textContent = `No verified code for "${qRaw}" yet`;
+          if (descEl) descEl.textContent = `Want a verified ${qRaw} referral code listed on MyReferralCode? Suggest ${qRaw} or submit your working invite code and we will verify and publish it.`;
+          if (submitBtn) {
+            submitBtn.href = `/contact.html?app=${encodeURIComponent(qRaw)}#submit-form`;
+            submitBtn.textContent = `Suggest & Add ${qRaw} Code →`;
+          }
+        } else {
+          if (titleEl) titleEl.textContent = 'No verified listing matches that app yet';
+          if (descEl) descEl.textContent = 'Looking for a referral code for another app? Suggest the app or submit your working referral code and we will verify and publish it on MyReferralCode.';
+          if (submitBtn) {
+            submitBtn.href = '/contact.html#submit-form';
+            submitBtn.textContent = 'Suggest & Add This App Code →';
+          }
+        }
+        empty.classList.remove('is-hidden');
+      }
       return;
     }
     if (empty) empty.classList.add('is-hidden');
@@ -795,6 +816,40 @@
         setTimeout(() => { btn.textContent = orig; }, 2000);
       });
     });
+
+    // Contact / Suggest-an-App submission form (contact.html)
+    const submitForm = document.getElementById('submit-form');
+    if (submitForm) {
+      const appParam = new URLSearchParams(window.location.search).get('app');
+      const appInput = document.getElementById('sub-app');
+      if (appParam && appInput && !appInput.value) {
+        appInput.value = appParam.trim();
+      }
+      submitForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const appName = (document.getElementById('sub-app')?.value || '').trim();
+        const category = (document.getElementById('sub-category')?.value || '').trim();
+        const code = (document.getElementById('sub-code')?.value || '').trim();
+        const link = (document.getElementById('sub-link')?.value || '').trim() || 'Not provided';
+        const benefit = (document.getElementById('sub-benefit')?.value || '').trim();
+        const subject = `Referral Code Submission: ${appName} - MyReferralCode`;
+        const body = [
+          'Hello MyReferralCode Editorial Team,',
+          '',
+          'I would like to suggest/submit a referral code for listing on MyReferralCode.com:',
+          '',
+          `App / Platform: ${appName}`,
+          `Category: ${category}`,
+          `Referral Code: ${code}`,
+          `Official Invite Link: ${link}`,
+          `New-User Benefit & Qualifying Step: ${benefit}`,
+          '',
+          'Submitted via https://myreferralcode.com/contact.html'
+        ].join('\n');
+        window.location.href = `mailto:ck.guru1812@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        showToast(`Opening your email app to submit ${appName} for review!`);
+      });
+    }
 
     // Homepage directory initialization
     if (!document.getElementById('offers-grid')) return;
