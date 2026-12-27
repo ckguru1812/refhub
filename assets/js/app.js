@@ -403,6 +403,30 @@
         'Complete paperless PAN & DigiLocker Aadhaar e-KYC, link your bank account, and e-sign.',
         'Log in to both Zerodha Kite (stocks/F&O/IPOs) and Zerodha Coin (0% Direct Mutual Funds) with your single Client ID.'
       ]
+    },
+    {
+      id: 'country-delight-india',
+      app: 'Country Delight',
+      category: 'Subscriptions',
+      code: 'MILKREF3VTJN',
+      benefit: 'FREE VIP Trial Membership (up to 40% off farm-fresh milk & coconut water + VIP grocery discounts)',
+      valueInr: 150,
+      referrerBonus: 'Active wallet cashback after friend first recharge (check in-app)',
+      referrerValueInr: 150,
+      minReq: 'Brand-new Country Delight user in serviceable Indian locality; apply MILKREF3VTJN during signup & complete first wallet recharge',
+      link: 'https://cdrefer.onelink.me/IHN4/h6vbyv96',
+      guideUrl: '/country-delight-referral-code.html',
+      author: 'MyReferralCode Editorial',
+      verifiedYes: 1,
+      verifiedNo: 0,
+      lastVerified: '2026-12-27',
+      featured: true,
+      steps: [
+        'Tap the verified Country Delight invite link (https://cdrefer.onelink.me/IHN4/h6vbyv96) before installing.',
+        'Sign up with a brand-new Indian mobile number and select your delivery locality.',
+        'Confirm referral code MILKREF3VTJN during signup if prompted.',
+        'Activate your FREE VIP Trial Membership, complete your first qualifying wallet recharge, and schedule morning delivery before 11:59 PM.'
+      ]
     }
   ];
 
@@ -423,7 +447,8 @@
     { id: 'urban-company-india', label: 'Urban Company (Home Services)', signupInr: 100, referInr: 100 },
     { id: 'uber-india', label: 'Uber (Rides)', signupInr: 150, referInr: 150 },
     { id: 'coindcx-india', label: 'CoinDCX (Crypto)', signupInr: 100, referInr: 100 },
-    { id: 'zerodha-india', label: 'Zerodha Kite & Coin (Investing)', signupInr: 300, referInr: 300 }
+    { id: 'zerodha-india', label: 'Zerodha Kite & Coin (Investing)', signupInr: 300, referInr: 300 },
+    { id: 'country-delight-india', label: 'Country Delight (Dairy & Subscriptions)', signupInr: 150, referInr: 150 }
   ];
 
   let state = {
