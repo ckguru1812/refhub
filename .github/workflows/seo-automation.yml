@@ -9,6 +9,8 @@ on:
       - "sitemap.xml"
       - "feed.xml"
       - "robots.txt"
+  schedule:
+    - cron: "30 3 * * *"
   workflow_dispatch:
 
 jobs:

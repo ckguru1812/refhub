@@ -30,7 +30,7 @@
       link: 'https://groww.in/',
       guideUrl: '/groww-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -54,7 +54,7 @@
       link: 'https://link.firstclub.co.in/1Ooa/r?deep_link_sub1=ILLBJL&af_sub1=ILLBJL',
       guideUrl: '/firstclub-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -78,7 +78,7 @@
       link: 'https://milkbasket.u9ilnk.me/d/mF5b8wMaL4',
       guideUrl: '/milkbasket-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -104,7 +104,7 @@
       link: 'https://app.cred.club/spQx/sffmmxkw',
       guideUrl: '/cred-referral-link.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -128,7 +128,7 @@
       link: 'https://dl.dmart.in/lpkepnRA7y',
       guideUrl: '/dmart-ready-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -152,7 +152,7 @@
       link: 'https://phon.pe/f2yuvhbn',
       guideUrl: '/phonepe-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -176,7 +176,7 @@
       link: 'https://gpay.app.goo.gl/invite-dM0fG',
       guideUrl: '/gpay-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -200,7 +200,7 @@
       link: '',
       guideUrl: '/timezone-fun-app-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -224,7 +224,7 @@
       link: 'https://tp.sng.link/Ed2xs/qfiy/t5wr?_p=JITE0270',
       guideUrl: '/times-prime-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -249,7 +249,7 @@
       link: 'https://app.mmyt.co/Xm2V/5aa2eduh',
       guideUrl: '/makemytrip-referral-link.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -273,7 +273,7 @@
       link: 'https://app.goibibo.com/mnXF/wp5xxrk4',
       guideUrl: '/goibibo-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -297,7 +297,7 @@
       link: 'http://u.airtel.in/t9F5Vt',
       guideUrl: '/airtel-wifi-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -321,7 +321,7 @@
       link: 'https://m.urbancompany.com/ImbW/9313wrlp',
       guideUrl: '/urban-company-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -345,7 +345,7 @@
       link: 'https://referrals.uber.com/refer?id=gbkt5ubukm43',
       guideUrl: '/uber-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -369,7 +369,7 @@
       link: 'https://invite.coindcx.com/57984873',
       guideUrl: '/coindcx-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -393,7 +393,7 @@
       link: 'https://zerodha.com/open-account?c=MW4215',
       guideUrl: '/zerodha-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -417,7 +417,7 @@
       link: 'https://cdrefer.onelink.me/IHN4/h6vbyv96',
       guideUrl: '/country-delight-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 1,
+      verifiedYes: 0,
       verifiedNo: 0,
       lastVerified: '2026-12-27',
       featured: true,
@@ -572,13 +572,6 @@
     return (name || 'MR').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
   }
 
-  function getSuccessRate(o) {
-    const yes = (o.verifiedYes || 0) + (state.votes[o.id] === 'yes' ? 1 : 0);
-    const no = (o.verifiedNo || 0) + (state.votes[o.id] === 'no' ? 1 : 0);
-    const total = yes + no;
-    return total ? Math.round((yes / total) * 100) : 100;
-  }
-
   function getFilteredOffers() {
     const q = state.search.trim().toLowerCase();
     const list = state.offers.filter(o => {
@@ -593,7 +586,7 @@
     list.sort((a, b) => {
       if (state.sort === 'value') return (b.valueInr || 0) - (a.valueInr || 0);
       if (state.sort === 'newest') return String(b.lastVerified).localeCompare(String(a.lastVerified));
-      return (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || getSuccessRate(b) - getSuccessRate(a);
+      return (b.featured ? 1 : 0) - (a.featured ? 1 : 0);
     });
     return list;
   }
@@ -655,11 +648,8 @@
     if (empty) empty.classList.add('is-hidden');
 
     grid.innerHTML = list.map(o => {
-      const rate = getSuccessRate(o);
       const userVote = state.votes[o.id];
       const isSaved = state.saved.includes(o.id);
-      const yesCount = (o.verifiedYes || 0) + (userVote === 'yes' ? 1 : 0);
-      const noCount = (o.verifiedNo || 0) + (userVote === 'no' ? 1 : 0);
       const guideAction = o.guideUrl
         ? `<a href="${escapeHtml(o.guideUrl)}" class="btn btn-secondary btn-sm">Full Guide &rarr;</a>`
         : `<button type="button" class="btn btn-secondary btn-sm" data-action="guide" data-id="${escapeHtml(o.id)}">Guide &rarr;</button>`;
@@ -695,10 +685,10 @@
           <div class="offer-footer">
             <div class="vote-group">
               <button type="button" class="icon-btn ${userVote === 'yes' ? 'is-yes' : ''}" data-action="vote-yes" data-id="${escapeHtml(o.id)}" aria-label="Mark ${escapeHtml(o.app)} code as working">
-                &#128077; ${yesCount}
+                &#128077; Works
               </button>
               <button type="button" class="icon-btn ${userVote === 'no' ? 'is-no' : ''}" data-action="vote-no" data-id="${escapeHtml(o.id)}" aria-label="Report ${escapeHtml(o.app)} code expired">
-                &#128078; ${noCount}
+                &#128078; Report
               </button>
             </div>
             <div class="action-group">
@@ -1042,7 +1032,7 @@
           referrerValueInr: Math.round(valueInr * 0.6),
           minReq,
           author,
-          verifiedYes: 1,
+          verifiedYes: 0,
           verifiedNo: 0,
           lastVerified: todayIso(),
           featured: false,

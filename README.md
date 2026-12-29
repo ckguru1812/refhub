@@ -4,10 +4,13 @@
 
 MyReferralCode is a fast, static directory of verified Indian app referral codes, working invite links, and step-by-step signup bonus guides hosted on GitHub Pages.
 
-## Verified Referral Guides (14 Live Pages)
+## Verified Referral Guides (17 Live Pages)
 
 | Verified Referral Guide | Path |
 | :--- | :--- |
+| [CoinDCX Referral Code](https://myreferralcode.com/coindcx-referral-code.html) | `/coindcx-referral-code.html` |
+| [Country Delight Referral Code](https://myreferralcode.com/country-delight-referral-code.html) | `/country-delight-referral-code.html` |
+| [Zerodha Referral Code](https://myreferralcode.com/zerodha-referral-code.html) | `/zerodha-referral-code.html` |
 | [Airtel WiFi Referral Code "t9F5Vt" (2026) — Fiber Discount](https://myreferralcode.com/airtel-wifi-referral-code.html) | `/airtel-wifi-referral-code.html` |
 | [CRED Referral Link (2026) — Verified Signup Cashback Guide](https://myreferralcode.com/cred-referral-link.html) | `/cred-referral-link.html` |
 | [DMart Ready Referral Code "lpkepnRA7y" (2026) — Signup Bonus](https://myreferralcode.com/dmart-ready-referral-code.html) | `/dmart-ready-referral-code.html` |
