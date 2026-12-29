@@ -11,6 +11,8 @@ on:
       - "robots.txt"
       - "llms.txt"
       - "llms-full.txt"
+      - "assets/js/app.js"
+      - "assets/css/styles.css"
   schedule:
     # Runs daily at 9:00 AM IST (03:30 UTC)
     - cron: "30 3 * * *"
