@@ -30,9 +30,9 @@
       link: 'https://groww.in/',
       guideUrl: '/groww-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Open Groww using the invite link or enter code R58G55 during initial signup.',
@@ -54,9 +54,9 @@
       link: 'https://link.firstclub.co.in/1Ooa/r?deep_link_sub1=ILLBJL&af_sub1=ILLBJL',
       guideUrl: '/firstclub-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Open the verified FirstClub invite link before installing or creating your account.',
@@ -78,9 +78,9 @@
       link: 'https://milkbasket.u9ilnk.me/d/mF5b8wMaL4',
       guideUrl: '/milkbasket-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Open the verified Milkbasket invite link before installing or creating your account.',
@@ -104,9 +104,9 @@
       link: 'https://app.cred.club/spQx/sffmmxkw',
       guideUrl: '/cred-referral-link.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the active CRED invite link directly on your phone (no manual code required).',
@@ -128,9 +128,9 @@
       link: 'https://dl.dmart.in/lpkepnRA7y',
       guideUrl: '/dmart-ready-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Open the verified DMart Ready invite link before installing or creating your account.',
@@ -152,9 +152,9 @@
       link: 'https://phon.pe/f2yuvhbn',
       guideUrl: '/phonepe-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified PhonePe invite link before installing the app so code f2yuvhbn tracks automatically.',
@@ -176,9 +176,9 @@
       link: 'https://gpay.app.goo.gl/invite-dM0fG',
       guideUrl: '/gpay-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Google Pay invite link before installing or creating your account.',
@@ -200,9 +200,9 @@
       link: '',
       guideUrl: '/timezone-fun-app-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Download the official Timezone Fun App from the Google Play Store or Apple App Store.',
@@ -224,9 +224,9 @@
       link: 'https://tp.sng.link/Ed2xs/qfiy/t5wr?_p=JITE0270',
       guideUrl: '/times-prime-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Times Prime invite link so referral code JITE0270 links automatically.',
@@ -249,9 +249,9 @@
       link: 'https://app.mmyt.co/Xm2V/5aa2eduh',
       guideUrl: '/makemytrip-referral-link.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified MakeMyTrip invite link on your smartphone (mobile app only).',
@@ -273,9 +273,9 @@
       link: 'https://app.goibibo.com/mnXF/wp5xxrk4',
       guideUrl: '/goibibo-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Goibibo invite link on your phone so referral code wp5xxrk4 tracks automatically.',
@@ -297,9 +297,9 @@
       link: 'http://u.airtel.in/t9F5Vt',
       guideUrl: '/airtel-wifi-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Airtel WiFi invite link before booking your new broadband connection.',
@@ -321,9 +321,9 @@
       link: 'https://m.urbancompany.com/ImbW/9313wrlp',
       guideUrl: '/urban-company-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Urban Company invite link on your phone before installing so code 9313wrlp tracks automatically.',
@@ -345,9 +345,9 @@
       link: 'https://referrals.uber.com/refer?id=gbkt5ubukm43',
       guideUrl: '/uber-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Uber invite link on your smartphone before creating your account.',
@@ -369,9 +369,9 @@
       link: 'https://invite.coindcx.com/57984873',
       guideUrl: '/coindcx-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified CoinDCX invite link (https://invite.coindcx.com/57984873) before installing or signing up.',
@@ -393,9 +393,9 @@
       link: 'https://zerodha.com/open-account?c=MW4215',
       guideUrl: '/zerodha-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Click the official Zerodha invite link (https://zerodha.com/open-account?c=MW4215) before entering your mobile number.',
@@ -417,9 +417,9 @@
       link: 'https://cdrefer.onelink.me/IHN4/h6vbyv96',
       guideUrl: '/country-delight-referral-code.html',
       author: 'MyReferralCode Editorial',
-      verifiedYes: 0,
+      verifiedYes: 1,
       verifiedNo: 0,
-      lastVerified: '2026-12-27',
+      lastVerified: '2026-12-29',
       featured: true,
       steps: [
         'Tap the verified Country Delight invite link (https://cdrefer.onelink.me/IHN4/h6vbyv96) before installing.',
@@ -491,7 +491,7 @@
   }
 
   function formatVerifiedDate(isoStr) {
-    return isoStr || '2026-12-27';
+    return isoStr || '2026-12-29';
   }
 
   function loadState() {
@@ -572,6 +572,13 @@
     return (name || 'MR').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
   }
 
+  function getSuccessRate(o) {
+    const yes = (o.verifiedYes || 0) + (state.votes[o.id] === 'yes' ? 1 : 0);
+    const no = (o.verifiedNo || 0) + (state.votes[o.id] === 'no' ? 1 : 0);
+    const total = yes + no;
+    return total ? Math.round((yes / total) * 100) : 100;
+  }
+
   function getFilteredOffers() {
     const q = state.search.trim().toLowerCase();
     const list = state.offers.filter(o => {
@@ -586,7 +593,7 @@
     list.sort((a, b) => {
       if (state.sort === 'value') return (b.valueInr || 0) - (a.valueInr || 0);
       if (state.sort === 'newest') return String(b.lastVerified).localeCompare(String(a.lastVerified));
-      return (b.featured ? 1 : 0) - (a.featured ? 1 : 0);
+      return (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || getSuccessRate(b) - getSuccessRate(a);
     });
     return list;
   }
@@ -648,8 +655,11 @@
     if (empty) empty.classList.add('is-hidden');
 
     grid.innerHTML = list.map(o => {
+      const rate = getSuccessRate(o);
       const userVote = state.votes[o.id];
       const isSaved = state.saved.includes(o.id);
+      const yesCount = (o.verifiedYes || 0) + (userVote === 'yes' ? 1 : 0);
+      const noCount = (o.verifiedNo || 0) + (userVote === 'no' ? 1 : 0);
       const guideAction = o.guideUrl
         ? `<a href="${escapeHtml(o.guideUrl)}" class="btn btn-secondary btn-sm">Full Guide &rarr;</a>`
         : `<button type="button" class="btn btn-secondary btn-sm" data-action="guide" data-id="${escapeHtml(o.id)}">Guide &rarr;</button>`;
@@ -674,7 +684,7 @@
             ${o.linkOnly ? `
             <div class="code-box">
               <span class="code-value" style="font-size:0.84rem;color:var(--brand-hover);">Invite Link Only${o.validUntil ? ' &bull; Till ' + escapeHtml(o.validUntil) : ''}</span>
-              <a href="${escapeHtml(o.link)}" target="_blank" rel="sponsored noopener" class="btn btn-primary btn-sm">Open Link &rarr;</a>
+              <a href="${escapeHtml(o.link)}" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary btn-sm">Open Link &rarr;</a>
             </div>` : `
             <div class="code-box">
               <code class="code-value">${escapeHtml(o.code)}</code>
@@ -685,10 +695,10 @@
           <div class="offer-footer">
             <div class="vote-group">
               <button type="button" class="icon-btn ${userVote === 'yes' ? 'is-yes' : ''}" data-action="vote-yes" data-id="${escapeHtml(o.id)}" aria-label="Mark ${escapeHtml(o.app)} code as working">
-                &#128077; Works
+                &#128077; ${yesCount}
               </button>
               <button type="button" class="icon-btn ${userVote === 'no' ? 'is-no' : ''}" data-action="vote-no" data-id="${escapeHtml(o.id)}" aria-label="Report ${escapeHtml(o.app)} code expired">
-                &#128078; Report
+                &#128078; ${noCount}
               </button>
             </div>
             <div class="action-group">
@@ -752,7 +762,7 @@
             <button type="button" class="icon-btn" data-action="save" data-id="${escapeHtml(o.id)}">Remove</button>
           </div>
           <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
-            ${o.linkOnly ? `<a href="${escapeHtml(o.link)}" target="_blank" rel="sponsored noopener" class="btn btn-primary btn-sm">Open Invite Link &rarr;</a>` : `<button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy ${escapeHtml(o.code)}</button>`}
+            ${o.linkOnly ? `<a href="${escapeHtml(o.link)}" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary btn-sm">Open Invite Link &rarr;</a>` : `<button type="button" class="btn btn-primary btn-sm" data-action="copy" data-id="${escapeHtml(o.id)}">Copy ${escapeHtml(o.code)}</button>`}
             <button type="button" class="icon-btn" data-action="toggle-redeemed" data-id="${escapeHtml(o.id)}">${done ? '&#10003; Redeemed' : 'Mark Redeemed'}</button>
           </div>
         </div>
@@ -1032,7 +1042,7 @@
           referrerValueInr: Math.round(valueInr * 0.6),
           minReq,
           author,
-          verifiedYes: 0,
+          verifiedYes: 1,
           verifiedNo: 0,
           lastVerified: todayIso(),
           featured: false,
